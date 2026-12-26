@@ -23,16 +23,16 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lib
+from identity import reference
 
 ALIASES = lib.ROOT / "crosswalks" / "producer_aliases.csv"
-REFERENCE = lib.ROOT / "data" / "reference" / "producers_geo.csv"
 FIELDS = ["producer_name", "wid", "wcm_name", "notes"]
 
 
 def map_names() -> dict[str, list[str]]:
     """World Cider Map ID -> every name it is known by, primary and alternate."""
     names: dict[str, list[str]] = {}
-    for r in lib.read_csv(REFERENCE):
+    for r in reference():
         wid = lib.clean(r.get("wid", ""))
         if wid:
             names.setdefault(wid, []).append(lib.clean(r["name"]))
@@ -64,7 +64,7 @@ def main() -> int:
             skipped.append((name, "marked X: not in the World Cider Map"))
             continue
         if wid not in known:
-            problems.append((name, f"wid {wid} is not in producers_geo.csv"))
+            problems.append((name, f"wid {wid} is not in the World Cider Map"))
             continue
         if r.get("status") == "matches-known-producer":
             noop.append((name, wid))

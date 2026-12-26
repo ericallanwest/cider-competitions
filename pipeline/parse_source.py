@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lib
+from identity import reference
 
 CONFIG = lib.CONFIG / "parsed_sources.csv"
 PARSED = lib.ROOT / "data" / "parsed"
@@ -61,14 +62,10 @@ def known_wids(competition_id: str) -> dict:
         return re.sub(r"[^a-z0-9]", "", text.casefold())
 
     out = {}
-    ref = lib.ROOT / "data" / "reference" / "producers_geo.csv"
-    if ref.exists():
-        by_name = {}
-        for r in lib.read_csv(ref):
-            wid = lib.clean(r.get("wid", ""))
-            if wid:
-                by_name.setdefault(key(r["name"]), set()).add(wid)
-        out = {k: next(iter(v)) for k, v in by_name.items() if len(v) == 1}
+    by_name = {}
+    for r in reference():
+        by_name.setdefault(key(r["name"]), set()).add(r["wid"])
+    out = {k: next(iter(v)) for k, v in by_name.items() if len(v) == 1}
 
     tables = lib.read_csv(lib.CONFIG / "sheet_tables.csv")
     tab = next((t for t in tables

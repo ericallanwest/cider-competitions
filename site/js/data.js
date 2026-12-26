@@ -45,6 +45,29 @@ export function producerLinks(p){
     .map(k => [k, lk[k].startsWith('http') ? lk[k] : (LINK_PREFIX[k] || '') + lk[k]]);
 }
 
+// Spelling differences a reader would not notice: which apostrophe, which case.
+export const nameKey = s => (s || '').trim().toLowerCase()
+  .replace(/[\u2018\u2019\u02bc\u00b4`]/g, "'").replace(/[\u201c\u201d]/g, '"');
+
+/** The producer whose permanent page this is, or null on the main page. */
+export const PAGE_ID = Number(document.documentElement.dataset.producer) || null;
+
+/** A producer's address. Those in the World Cider Map have a permanent page
+ *  under their map ID; the rest can only be found by name. */
+export const producerHref = p => p && p.id
+  ? `producer/${p.id}/` : `#/producer?q=${encodeURIComponent((p && p.n) || '')}`;
+
+/** Find a producer by any name it was entered under. */
+export function producerNamed(name){
+  const key = nameKey(name);
+  return D.producers.find(p => nameKey(p.n) === key)
+    || D.producers.find(p => (p.aka || []).some(a => nameKey(a) === key)) || null;
+}
+
+/** Whether a producer's name, or any other it was entered under, contains `needle`. */
+export const nameHas = (p, needle) => !!p
+  && [p.n, ...(p.aka || [])].some(n => nameKey(n).includes(needle));
+
 export const MEDAL_LABEL = {double_gold:'Double Gold',gold:'Gold',silver:'Silver',
   bronze:'Bronze',commended:'Commended'};
 

@@ -26,6 +26,7 @@ jobs:
       # Rebuild from the committed snapshot and verify nothing drifted.
       # Refreshing from Google Sheets is a deliberate local step, not automatic.
       - run: python pipeline/run_all.py
+      - run: python -m unittest discover tests
 
       - name: Fail if generated data is out of date
         run: |

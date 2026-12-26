@@ -77,16 +77,14 @@ def main() -> int:
     # Staging" tab that competition workbooks carry, so this check is repo-wide
     # and blocking rather than advisory.
     leaked = []
-    for path in sorted(lib.ROOT.rglob("*")):
-        if not path.is_file():
+    # Tracked files plus new ones git does not ignore: all that could be committed.
+    # One call, because asking git about each file takes minutes.
+    listed = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+                            cwd=lib.ROOT, capture_output=True, check=True).stdout.decode("utf-8")
+    for rel in sorted(filter(None, listed.split("\0"))):
+        path = lib.ROOT / rel
+        if rel.startswith("site/vendor/") or not path.is_file():
             continue
-        rel = path.relative_to(lib.ROOT).as_posix()
-        if rel.startswith((".git/", ".venv/", "site/vendor/")) or "__pycache__" in rel:
-            continue
-        if subprocess.call(["git", "check-ignore", "-q", str(path)],
-                           cwd=lib.ROOT, stdout=subprocess.DEVNULL,
-                           stderr=subprocess.DEVNULL) == 0:
-            continue          # ignored by git, so it will never be committed
         try:
             if SECRET.search(path.read_text(encoding="utf-8", errors="replace")):
                 leaked.append(rel)

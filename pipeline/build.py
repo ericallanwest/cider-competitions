@@ -1,4 +1,4 @@
-"""Emit the static JSON the site loads, plus the Tableau parity extract.
+"""Emit the static JSON and producer pages the site serves, plus the Tableau extract.
 
 Column-oriented with integer-coded dimensions: the whole dataset is small
 enough to ship in one payload and filter in the browser, so the site needs no
@@ -10,6 +10,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lib
+from identity import Resolver, match_key
+from pages import write_pages
+from producers import producer_key
 
 # producers.csv column -> the one-letter key the site reads.
 LINK_KEYS = {"w": "website", "f": "facebook", "i": "instagram", "g": "google",
@@ -52,14 +55,19 @@ def main() -> None:
     kind_vocab, kind_ix = coded(r["award_kind"] for r in awards)
     special_vocab, special_ix = coded(r["special_award"] for r in awards)
     cat_vocab, cat_ix = coded(r["category_raw"] for r in awards)
-    prod_ix = {p["producer_name"].casefold(): i for i, p in enumerate(producers)}
+    # Awards and producers.csv are joined on the same key producers.py grouped by.
+    resolve = Resolver(awards)
+    keys = [producer_key(r, resolve) for r in awards]
+    row_of = {p["wid"] or "name:" + match_key(p["producer_name"]): i
+              for i, p in enumerate(producers)}
+    prod_ix = [row_of[k] for k in keys]
 
     SITE_DATA.mkdir(parents=True, exist_ok=True)
     json.dump({
         "n": len(awards),
         "c": [comp_ix.get(r["competition_id"], -1) for r in awards],
         "y": [int(r["year"]) if r["year"] else 0 for r in awards],
-        "p": [prod_ix.get(r["producer_name"].casefold(), -1) for r in awards],
+        "p": prod_ix,
         "s": [style_ix.get(r["style_group"], -1) for r in awards],
         "m": [medal_ix.get(r["medal_level"], -1) for r in awards],
         "k": [kind_ix.get(r["award_kind"], -1) for r in awards],
@@ -69,7 +77,10 @@ def main() -> None:
     }, open(SITE_DATA / "awards.json", "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False)
 
     json.dump([{
-        "n": p["producer_name"], "id": p["producer_id"],
+        "n": p["producer_name"],
+        # Only a World Cider Map ID makes a permanent page, so only those have one.
+        **({"id": int(p["wid"])} if p["wid"] else {}),
+        **({"aka": p["also_entered_as"].split("; ")} if p["also_entered_as"] else {}),
         "md": int(p["medals"] or 0), "aw": int(p["awards"] or 0),
         "f": int(p["first_year"]) if p["first_year"] else 0,
         "l": int(p["last_year"]) if p["last_year"] else 0,
@@ -100,12 +111,19 @@ def main() -> None:
         "geocoded_share": round(geocoded / len(producers), 3),
     }, open(SITE_DATA / "meta.json", "w", encoding="utf-8"), indent=1)
 
+    write_pages(producers, resolve)
+
     # Tableau parity extract - keeps the existing .twb working off this pipeline.
+    # It joins on the name as entered, so it keeps one row per name.
     EXPORTS.mkdir(parents=True, exist_ok=True)
+    first = {}
+    for r, i in zip(awards, prod_ix):
+        first.setdefault(r["producer_name"].casefold(), (r["producer_name"], i))
+    medalists = [(name, producers[i]) for name, i in sorted(first.values(), key=lambda x: (x[1], x[0]))]
     lib.write_csv(EXPORTS / "medalists.csv", [{
-        "WID": p["wid"], "Medalist": p["producer_name"], "Region": p["region"],
+        "WID": p["wid"], "Medalist": name, "Region": p["region"],
         "Country": p["country"], "Latitude": p["latitude"], "Longitude": p["longitude"],
-    } for p in producers], ["WID", "Medalist", "Region", "Country", "Latitude", "Longitude"])
+    } for name, p in medalists], ["WID", "Medalist", "Region", "Country", "Latitude", "Longitude"])
 
     rollup: dict[tuple, int] = {}
     for r in awards:
