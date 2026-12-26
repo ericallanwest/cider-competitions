@@ -1,0 +1,59 @@
+name: Update from World Cider Map
+
+# Picks up the newest ciderguide release, which is cut on Mondays at 09:17 UTC.
+# Tuesday is a second chance, since scheduled runs can start hours late.
+# Nothing is committed or deployed if the pipeline or a test fails.
+
+on:
+  schedule:
+    - cron: "47 13 * * 1,2"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-map
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python pipeline/update_map.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: python pipeline/run_all.py
+      - run: python -m unittest discover tests
+      - id: commit
+        name: Commit if anything changed
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Already up to date." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          release=$(python -c "import json; print(json.load(open('data/reference/world_cider_map.json'))['release'])")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update producers from World Cider Map $release"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          git show --stat --format=%s HEAD >> "$GITHUB_STEP_SUMMARY"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/build.yml

@@ -1343,17 +1343,6 @@ WID,Medalist,Year,Event,Awards
 1384,Le Père Jules,2014,Great Lakes International Cider and Perry Competition,6
 1384,Le Père Jules,2016,Great Lakes International Cider and Perry Competition,3
 1384,Le Père Jules,2017,Great Lakes International Cider and Perry Competition,1
-139,Donovan Orchards Estate Ciders,2012,Great Lakes International Cider and Perry Competition,2
-139,Donovan Orchards Estate Ciders,2013,Great Lakes International Cider and Perry Competition,6
-139,Donovan Orchards Estate Ciders,2014,Great Lakes International Cider and Perry Competition,3
-139,Donovan Orchards Estate Ciders,2015,Great Lakes International Cider and Perry Competition,5
-139,Donovan Orchards Estate Ciders,2016,Great Lakes International Cider and Perry Competition,5
-139,Donovan Orchards Estate Ciders,2017,Great Lakes International Cider and Perry Competition,2
-139,Donovan Orchards Estate Ciders,2018,Great Lakes International Cider and Perry Competition,3
-139,Donovan Orchards Estate Ciders,2019,Great Lakes International Cider and Perry Competition,3
-139,Donovan Orchards Estate Ciders,2021,Great Lakes International Cider and Perry Competition,3
-139,Donovan Orchards Estate Ciders,2022,Great Lakes International Cider and Perry Competition,4
-139,Donovan Orchards Estate Ciders,2023,Great Lakes International Cider and Perry Competition,3
 14,Cherry Creek Cellars,2015,Great Lakes International Cider and Perry Competition,2
 14,Cherry Creek Cellars,2016,Great Lakes International Cider and Perry Competition,1
 14,Cherry Creek Cellars,2017,Great Lakes International Cider and Perry Competition,1
@@ -2121,6 +2110,7 @@ WID,Medalist,Year,Event,Awards
 179,ACE Cider,2021,U.S. Open Cider Championship,2
 179,ACE Cider,2022,U.S. Open Cider Championship,2
 179,ACE Cider,2024,U.S. Open Cider Championship,1
+179,Ace Cider,2025,Great Lakes International Cider and Perry Competition,5
 179,California Cider Company,2015,Great Lakes International Cider and Perry Competition,4
 179,California Cider Company,2016,Great Lakes International Cider and Perry Competition,1
 179,California Cider Company,2017,Great Lakes International Cider and Perry Competition,5
@@ -2923,7 +2913,18 @@ WID,Medalist,Year,Event,Awards
 232,Descendant Cider Company,2016,Great Lakes International Cider and Perry Competition,2
 232,Descendant Cider Company,2017,Great Lakes International Cider and Perry Competition,3
 232,Descendant Cider Company,2018,Great Lakes International Cider and Perry Competition,3
+2325,Donovan Orchards Estate Ciders,2012,Great Lakes International Cider and Perry Competition,2
+2325,Donovan Orchards Estate Ciders,2013,Great Lakes International Cider and Perry Competition,6
+2325,Donovan Orchards Estate Ciders,2014,Great Lakes International Cider and Perry Competition,3
+2325,Donovan Orchards Estate Ciders,2015,Great Lakes International Cider and Perry Competition,5
+2325,Donovan Orchards Estate Ciders,2016,Great Lakes International Cider and Perry Competition,5
+2325,Donovan Orchards Estate Ciders,2017,Great Lakes International Cider and Perry Competition,2
 2325,Donovan Orchards Estate Ciders,2018,Cidercraft Awards,1
+2325,Donovan Orchards Estate Ciders,2018,Great Lakes International Cider and Perry Competition,3
+2325,Donovan Orchards Estate Ciders,2019,Great Lakes International Cider and Perry Competition,3
+2325,Donovan Orchards Estate Ciders,2021,Great Lakes International Cider and Perry Competition,3
+2325,Donovan Orchards Estate Ciders,2022,Great Lakes International Cider and Perry Competition,4
+2325,Donovan Orchards Estate Ciders,2023,Great Lakes International Cider and Perry Competition,3
 2334,Elemental Cider,2024,Australian Cider Awards,1
 2337,Llanblethian Orchards,2023,Museum of Cider International Cider & Perry Competition,3
 2337,Llanblethian Orchards,2024,Museum of Cider International Cider & Perry Competition,1
@@ -4357,7 +4358,6 @@ WID,Medalist,Year,Event,Awards
 3127,Armada Cider 1588,2023,International Cider Challenge,1
 3127,Armada Cider 1588,2024,International Cider Challenge,1
 3129,A1A Cider,2025,Great Lakes International Cider and Perry Competition,2
-3129,Ace Cider,2025,Great Lakes International Cider and Perry Competition,5
 3130,Pirinum,2021,CiderWorld Awards,1
 3133,Szczepanówka,2019,Salón Internacional de les Sidres de Gala (SISGA),1
 3133,Szczepanówka,2020,Salón Internacional de les Sidres de Gala (SISGA),1
