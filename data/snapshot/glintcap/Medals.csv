@@ -630,7 +630,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 7640,2023,🥉 BRONZE,,4,39,Ore Creek Craft Cider,Ore Creek Craft Cider,Ore Creek Craft Cider,Chappy,Fruit Cider,Fruit Cider,K
 7728,2023,🥉 BRONZE,,4,44,Schaefer / Pux Cider,Pux Cider,Pux Cider,Goat Father,Fruit Cider,Fruit Cider,K
 7221,2023,🥉 BRONZE,,4,729,Blue Moon Estate Winery & Cider Worx,Raven's Moon Craft Cider,Blue Moon Winery & Ciderworx,Apple Raspberry,Fruit Cider,Fruit Cider,K
-7189,2023,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Field Blend,Fruit Cider,Fruit Cider,K
+7189,2023,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Field Blend,Fruit Cider,Fruit Cider,K
 7757,2023,🥉 BRONZE,,4,553,Seattle Cider Company,Seattle Cider Company,Seattle Cider Company,Wild Raspberry,Fruit Cider,Fruit Cider,K
 7777,2023,🥉 BRONZE,,4,1916,Sidewood Estate,Sidewood Estate,Sidewood Estate,Sidewood Strawberry Apple Cider,Fruit Cider,Fruit Cider,K
 7782,2023,🥉 BRONZE,,4,1314,Sidra El Gaitero,Sidra El Gaitero,Sidra El Gaitero,El Gaitero Spring Cider Apple+Grape,Fruit Cider,Fruit Cider,K
@@ -919,8 +919,8 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 7677,2023,🥈 SILVER,,3,1912,Puget Sound Cider Company,Puget Sound Cider Company,Puget Sound Cider Company,Strawberry Rhubarb,Specialty Cider and Perry,Specialty Cider and Perry,P
 7216,2023,🥈 SILVER,,3,729,Blue Moon Estate Winery & Cider Worx,Raven's Moon Craft Cider,Blue Moon Winery & Ciderworx,Ginger Perry Cider,Specialty Cider and Perry,Specialty Cider and Perry,P
 7218,2023,🥈 SILVER,,3,729,Blue Moon Estate Winery & Cider Worx,Raven's Moon Craft Cider,Blue Moon Winery & Ciderworx,Ragged Ass Road,Specialty Cider and Perry,Specialty Cider and Perry,P
-7187,2023,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,New England Style Cider,Specialty Cider and Perry,Specialty Cider and Perry,P
-7188,2023,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Tart Cherry Perry,Specialty Cider and Perry,Specialty Cider and Perry,P
+7187,2023,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,New England Style Cider,Specialty Cider and Perry,Specialty Cider and Perry,P
+7188,2023,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Tart Cherry Perry,Specialty Cider and Perry,Specialty Cider and Perry,P
 7703,2023,🥈 SILVER,,3,889,Sage Bird Ciderworks,Sage Bird Ciderworks,Sage Bird Ciderworks,Raspberry Ridge,Specialty Cider and Perry,Specialty Cider and Perry,P
 7716,2023,🥈 SILVER,,3,827,Salt Spring Wild Cider,Salt Spring Wild Cider,Salt Spring Wild Cider,Hopped Apricot,Specialty Cider and Perry,Specialty Cider and Perry,P
 7751,2023,🥈 SILVER,,3,553,Seattle Cider Company,Seattle Cider Company,Seattle Cider Company,Pineapple Agave,Specialty Cider and Perry,Specialty Cider and Perry,P
@@ -1431,8 +1431,8 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 6591,2022,🥉 BRONZE,,4,484,Ploughman Cider,Ploughman Cider,Ploughman Cider,Dabinett-Roxbury Russet,Traditional Cider - Dry,Traditional Cider,E
 6606,2022,🥉 BRONZE,,4,1717,Presque Isle Farm Cider,Presque Isle Farm Cider,Presque Isle Farm Cider,Bulmer's Reserve,Traditional Cider - Dry,Traditional Cider,E
 6618,2022,🥉 BRONZE,,4,1912,Puget Sound Cider Company,Puget Sound Cider Company,Puget Sound Cider Company,Brown Snout,Traditional Cider - Dry,Traditional Cider,E
-6105,2022,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Black Rock Kingston Black,Traditional Cider - Dry,Traditional Cider,E
-6106,2022,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett Dry Heritage,Traditional Cider - Dry,Traditional Cider,E
+6105,2022,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Black Rock Kingston Black,Traditional Cider - Dry,Traditional Cider,E
+6106,2022,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett Dry Heritage,Traditional Cider - Dry,Traditional Cider,E
 6696,2022,🥉 BRONZE,,4,553,Seattle Cider Company,Seattle Cider Company,Seattle Cider Company,City Fruit '18,Traditional Cider - Dry,Traditional Cider,E
 6698,2022,🥉 BRONZE,,4,553,Seattle Cider Company,Seattle Cider Company,Seattle Cider Company,Stoke Red,Traditional Cider - Dry,Traditional Cider,E
 6734,2022,🥉 BRONZE,,4,570,Snowdrift Cider Co.,Snowdrift Cider Co.,Snowdrift Cider Co.,Marie Menard,Traditional Cider - Dry,Traditional Cider,E
@@ -1616,7 +1616,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 6616,2022,🥈 SILVER,,3,1912,Puget Sound Cider Company,Puget Sound Cider Company,Puget Sound Cider Company,Wild Red Huckleberry,Fruit Cider,Fruit Cider,K
 6623,2022,🥈 SILVER,,3,271,Ragged and Right Cider Project,Ragged and Right Cider Project,Ragged and Right Cider Project,Tulip Fest Cider,Fruit Cider,Fruit Cider,K
 6138,2022,🥈 SILVER,,3,729,Blue Moon Estate Winery & Cider Worx,Raven's Moon Craft Cider,Blue Moon Winery & Ciderworx,Tayberry Apple Cider,Fruit Cider,Fruit Cider,K
-6104,2022,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Field Blend,Fruit Cider,Fruit Cider,K
+6104,2022,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Field Blend,Fruit Cider,Fruit Cider,K
 6649,2022,🥈 SILVER,,3,827,Salt Spring Wild Cider,Salt Spring Wild Cider,Salt Spring Wild Cider,Elderberry Elderflower,Fruit Cider,Fruit Cider,K
 6655,2022,🥈 SILVER,,3,827,Salt Spring Wild Cider,Salt Spring Wild Cider,Salt Spring Wild Cider,Saskatoon Berry Cider,Fruit Cider,Fruit Cider,K
 6684,2022,🥈 SILVER,,3,553,Seattle Cider Company,Seattle Cider Company,Seattle Cider Company,Berry Rose,Fruit Cider,Fruit Cider,K
@@ -1827,7 +1827,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 6560,2022,🥉 BRONZE,,4,1074,Papa Moon Ciders,Papa Moon Vineyards & Winery,Papa Moon Vineyards & Winery,Jalapeno,Botanical Cider,Botanical Cider,M
 6581,2022,🥉 BRONZE,,4,1893,Peninsula Cellars,Peninsula Cellars,Peninsula Cellars,Havana Moon,Botanical Cider,Botanical Cider,M
 6143,2022,🥉 BRONZE,,4,729,Blue Moon Estate Winery & Cider Worx,Raven's Moon Craft Cider,Blue Moon Winery & Ciderworx,West Coast Chai Apple Cider,Botanical Cider,Botanical Cider,M
-6107,2022,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Ghost Lantern,Botanical Cider,Botanical Cider,M
+6107,2022,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Ghost Lantern,Botanical Cider,Botanical Cider,M
 6708,2022,🥉 BRONZE,,4,1921,Sidra Somarroza,Sidra Somarroza,Sidra Somarroza,Bíter Somarroza,Botanical Cider,Botanical Cider,M
 6828,2022,🥉 BRONZE,,4,631,Thor's Hard Cider,Thor's Hard Cider,Thor's Hard Cider,Rhubarbarian,Botanical Cider,Botanical Cider,M
 6842,2022,🥉 BRONZE,,4,841,Thornbury Craft Co.,Thornbury Craft Co.,Thornbury Cider House,Spiced Apple Cider,Botanical Cider,Botanical Cider,M
@@ -2290,7 +2290,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 5367,2021,🥉 BRONZE,,4,30,Left Foot Charley,Left Foot Charley,Left Foot Charley,Golden Russet,Modern Cider - Sweet,Modern Cider,B
 5416,2021,🥉 BRONZE,,4,415,Meriwether Cider Co.,Meriwether Cider Company,Meriwether Cider Company,Grumpy Scrumpy,Modern Cider - Sweet,Modern Cider,B
 5443,2021,🥉 BRONZE,,4,454,Number 12 Cider,Number 12 Cider,Number 12 Cider,Union,Modern Cider - Sweet,Modern Cider,B
-4987,2021,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Red Barn Farm Style,Modern Cider - Sweet,Modern Cider,B
+4987,2021,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Red Barn Farm Style,Modern Cider - Sweet,Modern Cider,B
 5560,2021,🥉 BRONZE,,4,515,Rhinegeist,Rhinegeist Brewery,Rhinegeist Brewery,Zappy,Modern Cider - Sweet,Modern Cider,B
 5577,2021,🥉 BRONZE,,4,529,Rootstock Cider and Spirits,Rootstock Ciderworks,Rootstock Ciderworks,Evercrisp,Modern Cider - Sweet,Modern Cider,B
 5651,2021,🥉 BRONZE,,4,566,Sly Clyde Ciderworks,Sly Clyde Ciderworks,Sly Clyde Ciderworks,Submersive,Modern Cider - Sweet,Modern Cider,B
@@ -2781,7 +2781,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 5520,2021,🥉 BRONZE,,4,1912,Puget Sound Cider Company,Puget Sound Cider Company,Puget Sound Cider Company,Strawberry,Fruit Cider,Fruit Cider,K
 5544,2021,🥉 BRONZE,,4,271,Ragged and Right Cider Project,Ragged and Right Cider Project,Ragged and Right Cider Project,Full Flat Peach,Fruit Cider,Fruit Cider,K
 5558,2021,🥉 BRONZE,,4,1716,Red Top Winery,Red Top Winery,Red Top Winery,Raspberry Cherry,Fruit Cider,Fruit Cider,K
-4986,2021,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Chandler Street Cherry,Fruit Cider,Fruit Cider,K
+4986,2021,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Chandler Street Cherry,Fruit Cider,Fruit Cider,K
 5564,2021,🥉 BRONZE,,4,1888,Rice Lake Hard Cider,Rice Lake Hard Cider,Rice Lake Hard Cider,Rice Lake Cranberry Dry Cider,Fruit Cider,Fruit Cider,K
 5570,2021,🥉 BRONZE,,4,521,Riverhead Cider House,Riverhead Ciderhouse,Riverhead Ciderhouse,Poolside Pineapple,Fruit Cider,Fruit Cider,K
 5573,2021,🥉 BRONZE,,4,46,Robinette Cellars,Robinette Cellars,Robinette Cellars,Rose,Fruit Cider,Fruit Cider,K
@@ -2954,7 +2954,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 5301,2021,🥈 SILVER,,3,322,Hawk Knob,Hawk Knob,Hawk Knob,Ambrosia,Wood Aged Cider,Wood Aged Cider,N
 5340,2021,🥈 SILVER,,3,350,Island Orchard Cider,Island Orchard Cider,Island Orchard Cider,Oak Aged Brut Reserve,Wood Aged Cider,Wood Aged Cider,N
 5401,2021,🥈 SILVER,,3,396,Lost Boy Cider,Lost Boy Cider,Lost Boy Cider,Barrel-Aged,Wood Aged Cider,Wood Aged Cider,N
-4988,2021,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Buffalo Bluegrass,Wood Aged Cider,Wood Aged Cider,N
+4988,2021,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Buffalo Bluegrass,Wood Aged Cider,Wood Aged Cider,N
 5704,2021,🥈 SILVER,,3,597,Stone Circle Cider,Stone Circle Cider,Stone Circle Cider,Small Batch Porter's Perfection,Wood Aged Cider,Wood Aged Cider,N
 5717,2021,🥈 SILVER,,3,53,Suttons Bay Ciders,Suttons Bay Ciders,Suttons Bay Ciders,Barrel Rider,Wood Aged Cider,Wood Aged Cider,N
 5748,2021,🥈 SILVER,,3,54,Tandem Ciders,Tandem Ciders,Tandem Ciders,Farmhouse,Wood Aged Cider,Wood Aged Cider,N
@@ -3504,7 +3504,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 4420,2019,🥈 SILVER,,3,484,Ploughman Cider,Ploughman Cider,Ploughman Cider,Stayman Winesap,Heritage Cider - Dry,Heritage Cider,C
 4427,2019,🥈 SILVER,,3,492,Prima Cider,Prima Cider,Prima Cider,Prima Most,Heritage Cider - Dry,Heritage Cider,C
 4436,2019,🥈 SILVER,,3,1912,Puget Sound Cider Company,Puget Sound Cider Company,Puget Sound Cider Company,Harrison,Heritage Cider - Dry,Heritage Cider,C
-3895,2019,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett Heritage Cider,Heritage Cider - Dry,Heritage Cider,C
+3895,2019,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett Heritage Cider,Heritage Cider - Dry,Heritage Cider,C
 4468,2019,🥈 SILVER,,3,534,Runcible Cider,Runcible Cider,Runcible Cider,Crab Nebula,Heritage Cider - Dry,Heritage Cider,C
 4509,2019,🥈 SILVER,,3,553,Seattle Cider Company,Seattle Cider Company,Seattle Cider Company,Crimson Gold,Heritage Cider - Dry,Heritage Cider,C
 4549,2019,🥈 SILVER,,3,1674,Sidra Trabanco,Sidra Trabanco,Sidra Trabanco,Poma Áurea,Heritage Cider - Dry,Heritage Cider,C
@@ -4029,7 +4029,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 4410,2019,🥈 SILVER,,3,2004,Paynter's Cider,Paynter's Cider,Paynter's Cider,The Pilgrim,Wood Aged Cider,Wood Aged Cider,N
 4411,2019,🥈 SILVER,,3,43,Phillips Ciders,Phillips Orchards & Cider Mill,Phillips Orchards & Cider Mill,Eugene,Wood Aged Cider,Wood Aged Cider,N
 4414,2019,🥈 SILVER,,3,43,Phillips Ciders,Phillips Orchards & Cider Mill,Phillips Orchards & Cider Mill,Peter,Wood Aged Cider,Wood Aged Cider,N
-3896,2019,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,White Hurricane - Gin Barrel Aged,Wood Aged Cider,Wood Aged Cider,N
+3896,2019,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,White Hurricane - Gin Barrel Aged,Wood Aged Cider,Wood Aged Cider,N
 4464,2019,🥈 SILVER,,3,529,Rootstock Ciderworks,Rootstock Ciderworks,Rootstock Ciderworks,Rootstock 2016 Legend,Wood Aged Cider,Wood Aged Cider,N
 4675,2019,🥈 SILVER,,3,632,Threadbare Cider,Threadbare Cider,Threadbare Cider,Bourbon Barrel Reserve,Wood Aged Cider,Wood Aged Cider,N
 4765,2019,🥈 SILVER,,3,661,Urban Tree Hard Cider,Urban Tree Hard Cider,Urban Tree Hard Cider,Barrel-aged,Wood Aged Cider,Wood Aged Cider,N
@@ -4056,7 +4056,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 4325,2019,🥉 BRONZE,,4,387,Liberty Ciderworks,Liberty Ciderworks,Liberty Ciderworks,Stonewall,Wood Aged Cider,Wood Aged Cider,N
 4380,2019,🥉 BRONZE,,4,38,Northville Winery and Brewing Company,Northville Winery and Brewing Company,Northville Winery and Brewing Company,Easy As Apple Rye,Wood Aged Cider,Wood Aged Cider,N
 4392,2019,🥉 BRONZE,,4,1130,Oliver's Cider and Perry,Oliver's Cider and Perry,Oliver's Cider and Perry,Gold Rush,Wood Aged Cider,Wood Aged Cider,N
-3897,2019,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Buffalo Bluegrass Kentucky Barrel Aged Cider,Wood Aged Cider,Wood Aged Cider,N
+3897,2019,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Buffalo Bluegrass Kentucky Barrel Aged Cider,Wood Aged Cider,Wood Aged Cider,N
 4489,2019,🥉 BRONZE,,4,545,Sapsucker Farms Yellow Belly Cidery,Sapsucker Farms Yellow Belly Cidery,Sapsucker Farms Yellow Belly Cidery,Yellow Belly Barrel Aged Cider,Wood Aged Cider,Wood Aged Cider,N
 4504,2019,🥉 BRONZE,,4,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Rumrunner (Prohibition),Wood Aged Cider,Wood Aged Cider,N
 4535,2019,🥉 BRONZE,,4,560,Shoal Hope Ciderworks,Shoal Hope Ciderworks,Shoal Hope Ciderworks,Empty Barrel,Wood Aged Cider,Wood Aged Cider,N
@@ -4463,7 +4463,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 3336,2018,🥈 SILVER,,3,407,McClure's Orchard & Winery,McClure's Orchard & Winery,McClure's Orchard & Winery,Bon-Bon,Modern Cider - Sweet,Modern Cider,B
 3397,2018,🥈 SILVER,,3,1771,Peat's Original Cider,Peat's Original Cider,Peat's Original Cider,The Huntsman,Modern Cider - Sweet,Modern Cider,B
 3424,2018,🥈 SILVER,,3,2026,Reinhart Foods,Reinhart's Cider,Reinhart's Cider,Reinhart's Light Cider,Modern Cider - Sweet,Modern Cider,B
-2947,2018,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Red Barn Farm Style,Modern Cider - Sweet,Modern Cider,B
+2947,2018,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Red Barn Farm Style,Modern Cider - Sweet,Modern Cider,B
 3429,2018,🥈 SILVER,,3,516,Ricker Hill,Ricker Hill,Ricker Hill,Mainiac Gold,Modern Cider - Sweet,Modern Cider,B
 3433,2018,🥈 SILVER,,3,521,Riverhead Ciderhouse,Riverhead Ciderhouse,Riverhead Ciderhouse,Apple Annie,Modern Cider - Sweet,Modern Cider,B
 3462,2018,🥈 SILVER,,3,545,Sapsucker Farms,Sapsucker Farms Yellow Belly Cidery,Sapsucker Farms Yellow Belly Cidery,Yellow Belly Semi-Sweet,Modern Cider - Sweet,Modern Cider,B
@@ -5021,7 +5021,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 3716,2018,🥉 BRONZE,,4,863,Wards Cider,Wards Cider,Wards Cider,Wards Ginger Apple Cider,Spiced Cider,Botanical Cider,m
 3750,2018,🥉 BRONZE,,4,1932,York County Cider,York County Cider,York County Cider,Ginger Snap,Spiced Cider,Botanical Cider,m
 2999,2018,🏆 BEST IN CLASS,1st Place,1,172,Bull City Ciderworks,Bull City Ciderworks,Bull City Ciderworks,Slow Ryed,Wood Aged Cider,Wood Aged Cider,N
-2944,2018,🏆 BEST IN CLASS,2nd Place,1,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Buffalo Bluegrass,Wood Aged Cider,Wood Aged Cider,N
+2944,2018,🏆 BEST IN CLASS,2nd Place,1,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Buffalo Bluegrass,Wood Aged Cider,Wood Aged Cider,N
 3075,2018,🏆 BEST IN CLASS,3rd Place,1,750,Cidrerie Milton,Cidrerie Milton,Cidrerie Milton,Cuivré fût de chêne,Wood Aged Cider,Wood Aged Cider,N
 3474,2018,🥇 GOLD,,2,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Rumrunner (Prohibition),Wood Aged Cider,Wood Aged Cider,N
 3744,2018,🥇 GOLD,,2,703,Wyndridge Farm,Wyndridge Farm,Wyndridge Farm Cidery,Northern Spy Heritage Reserve,Wood Aged Cider,Wood Aged Cider,N
@@ -5065,7 +5065,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 3412,2018,🥉 BRONZE,,4,498,Raging Cider & Mead Co,Raging Cider & Mead,Raging Cider & Mead,L'Enfant de Julian,Wood Aged Cider,Wood Aged Cider,N
 3414,2018,🥉 BRONZE,,4,498,Raging Cider & Mead Co,Raging Cider & Mead,Raging Cider & Mead,Wynola Scrump,Wood Aged Cider,Wood Aged Cider,N
 3422,2018,🥉 BRONZE,,4,823,Red Rover Craft Cider,Red Rover Craft Cider,Red Rover Craft Cider,Barrel Reserve #1,Wood Aged Cider,Wood Aged Cider,N
-2945,2018,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dry-Oak Aged,Wood Aged Cider,Wood Aged Cider,N
+2945,2018,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dry-Oak Aged,Wood Aged Cider,Wood Aged Cider,N
 3459,2018,🥉 BRONZE,,4,545,Sapsucker Farms,Sapsucker Farms Yellow Belly Cidery,Sapsucker Farms Yellow Belly Cidery,Yellow Belly Barrel Aged,Wood Aged Cider,Wood Aged Cider,N
 3485,2018,🥉 BRONZE,,4,553,Seattle Cider Company,Seattle Cider Company,Seattle Cider Company,Gravenstein Rosé 2017,Wood Aged Cider,Wood Aged Cider,N
 3502,2018,🥉 BRONZE,,4,560,Shoal Hope Ciderworks,Shoal Hope Ciderworks,Shoal Hope Ciderworks,Empty Barrel,Wood Aged Cider,Wood Aged Cider,N
@@ -5108,7 +5108,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 3392,2018,🥉 BRONZE,,4,912,Patriots' Heritage Cider,Patriots' Heritage Cider,Patriots' Heritage Cider,Oaky Dody,Wood Aged Specialty Cider,Wood Aged Specialty Cider,O
 3393,2018,🥉 BRONZE,,4,912,Patriots' Heritage Cider,Patriots' Heritage Cider,Patriots' Heritage Cider,Patriots' Cider,Wood Aged Specialty Cider,Wood Aged Specialty Cider,O
 3425,2018,🥉 BRONZE,,4,511,Renaissance Orchards,Renaissance Orchards,Renaissance Orchards,Black Plum Apéritif,Wood Aged Specialty Cider,Wood Aged Specialty Cider,O
-2946,2018,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,New England Style Cider,Wood Aged Specialty Cider,Wood Aged Specialty Cider,O
+2946,2018,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,New England Style Cider,Wood Aged Specialty Cider,Wood Aged Specialty Cider,O
 3488,2018,🥉 BRONZE,,4,553,Seattle Cider Company,Seattle Cider Company,Seattle Cider Company,Oaked Maple,Wood Aged Specialty Cider,Wood Aged Specialty Cider,O
 3550,2018,🥉 BRONZE,,4,52,Starcut Ciders,Starcut Ciders,Starcut Ciders,Bucket,Wood Aged Specialty Cider,Wood Aged Specialty Cider,O
 3703,2018,🥉 BRONZE,,4,664,Vermont Cider Company,Vermont Cider Company,Vermont Cider Company,Wyder's Reposado,Wood Aged Specialty Cider,Wood Aged Specialty Cider,O
@@ -5519,7 +5519,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 2115,2017,🥈 SILVER,,3,84,Alpenfire Cider,Alpenfire Cider,Alpenfire Cider,Ember,Traditional Cider - Dry,Traditional Cider,E
 2328,2017,🥈 SILVER,,3,1133,Dunkertons Cider,Dunkertons Cider and Perry,Dunkertons Cider and Perry,Dunkertons Black Fox Organic Cider,Traditional Cider - Dry,Traditional Cider,E
 2493,2017,🥈 SILVER,,3,387,Liberty Ciderworks,Liberty Ciderworks,Liberty Ciderworks,Porter's Perfection SV,Traditional Cider - Dry,Traditional Cider,E
-2186,2017,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett English Style,Traditional Cider - Dry,Traditional Cider,E
+2186,2017,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett English Style,Traditional Cider - Dry,Traditional Cider,E
 2577,2017,🥈 SILVER,,3,516,Ricker Hill,Ricker Hill,Ricker Hill,Mainiac New English Bittersweet,Traditional Cider - Dry,Traditional Cider,E
 2603,2017,🥈 SILVER,,3,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Wild English,Traditional Cider - Dry,Traditional Cider,E
 2226,2017,🥈 SILVER,,3,181,Carlton Cyderworks,Slake Cider,Slake Cider,French Lane Press,Traditional Cider - Dry,Traditional Cider,E
@@ -5540,7 +5540,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 2631,2017,🥉 BRONZE,,4,565,Slopeswell Cider Company,Working Hands Fermentation,Working Hands Fermentation,Mystrale,Traditional Cider - Dry,Traditional Cider,E
 2485,2017,🏆 BEST IN CLASS,1st Place,1,1587,Les Vergers de Kermao,Les Vergers de Kermao,Les Vergers de Kermao,Cidre AOP Cornouaille Kermao ,Traditional Cider - Sweet,Traditional Cider,F
 2325,2017,🏆 BEST IN CLASS,2nd Place,1,244,Dragon's Head Cider,Dragon's Head Cider,Dragon's Head Cider,Traditional Cider,Traditional Cider - Sweet,Traditional Cider,F
-2185,2017,🏆 BEST IN CLASS,3rd Place,1,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Black Rock - Kingston Black,Traditional Cider - Sweet,Traditional Cider,F
+2185,2017,🏆 BEST IN CLASS,3rd Place,1,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Black Rock - Kingston Black,Traditional Cider - Sweet,Traditional Cider,F
 2262,2017,🥈 SILVER,,3,1586,Cidre Le Brun,Cidre Le Brun,Cidre Le Brun,Le Brun AOP Cornouaille,Traditional Cider - Sweet,Traditional Cider,F
 2260,2017,🥈 SILVER,,3,1612,Cidre de Rhuys,Cidres Nicol,Cidre de Rhuys,Rhuys Cider - Brut,Traditional Cider - Sweet,Traditional Cider,F
 2358,2017,🥈 SILVER,,3,1913,Ferme de la Sapinière,Ferme de la Sapinière,Ferme de la Sapinière,Sapinière Rivage du Bessin 2015,Traditional Cider - Sweet,Traditional Cider,F
@@ -5863,7 +5863,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 2518,2017,🥈 SILVER,,3,420,Mill Bridge Winery,Mill Bridge Winery,Mill Bridge Winery,The OCC,Specialty Cider and Perry,Specialty Cider and Perry,P
 2529,2017,🥈 SILVER,,3,435,Nashi Orchards,Nashi Orchards,Nashi Orchards,Gingin,Specialty Cider and Perry,Specialty Cider and Perry,P
 2562,2017,🥈 SILVER,,3,823,Red Rover Craft Cider,Red Rover Craft Cider,Red Rover Craft Cider,Blues Cider,Specialty Cider and Perry,Specialty Cider and Perry,P
-2187,2017,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,New England Style Cider,Specialty Cider and Perry,Specialty Cider and Perry,P
+2187,2017,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,New England Style Cider,Specialty Cider and Perry,Specialty Cider and Perry,P
 2604,2017,🥈 SILVER,,3,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Wolf in the Woods,Specialty Cider and Perry,Specialty Cider and Perry,P
 2630,2017,🥈 SILVER,,3,1844,Sietsema Orchards,Sietsema Orchards,Sietsema Orchards,Lemongrass,Specialty Cider and Perry,Specialty Cider and Perry,P
 2634,2017,🥈 SILVER,,3,569,Snow Capped Cider,Snow Capped Cider,Snow Capped Cider,Magma Pomum,Specialty Cider and Perry,Specialty Cider and Perry,P
@@ -6100,7 +6100,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1848,2016,🥉 BRONZE,,4,490,Portland Cider Company,Portland Cider Company,Portland Cider Company,Sorta Sweet,Modern Cider,Modern Cider,a
 1870,2016,🥉 BRONZE,,4,44,Schaefer Cider Company,Pux Cider,Pux Cider,Empire Strikes Mac,Modern Cider,Modern Cider,a
 1849,2016,🥉 BRONZE,,4,501,Rebel Seed Cidery,Rebel Seed Cidery,Rebel Seed Cidery,Semi-Dry,Modern Cider,Modern Cider,a
-1571,2016,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Estate Reserve ,Modern Cider,Modern Cider,a
+1571,2016,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Estate Reserve ,Modern Cider,Modern Cider,a
 1855,2016,🥉 BRONZE,,4,824,Revel Cider Company,Revel Cider Company,Revel Cider Company,Liquid Gold,Modern Cider,Modern Cider,a
 1524,2016,🥉 BRONZE,,4,529,Rootstock Ciderworks,Rootstock Ciderworks,Rootstock Ciderworks,Rootstock Ciderworks Dry Hard Cider,Modern Cider,Modern Cider,a
 1879,2016,🥉 BRONZE,,4,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Flagship ,Modern Cider,Modern Cider,a
@@ -6208,7 +6208,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1741,2016,🥈 SILVER,,3,1150,Hogan's Cider,Hogan's Cider,Hogan's Cider,Hogan's Medium Cider,English Cider,Traditional Cider,e
 1823,2016,🥈 SILVER,,3,1882,Newton Court Cider,Newton Court Cider,Newton Court Cider,Gasping Goose,English Cider,Traditional Cider,e
 1839,2016,🥈 SILVER,,3,1130,Oliver's Cider & Perry,Oliver's Cider and Perry,Oliver's Cider and Perry,Gold Rush #4,English Cider,Traditional Cider,e
-1569,2016,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett English Style Cider,English Cider,Traditional Cider,e
+1569,2016,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett English Style Cider,English Cider,Traditional Cider,e
 1610,2016,🥈 SILVER,,3,181,Carlton Cyderworks,Slake Cider,Slake Cider,Citizen,English Cider,Traditional Cider,e
 1967,2016,🥈 SILVER,,3,600,Stormalong Cider,Stormalong Cider,Stormalong Cider,Kingston Black,English Cider,Traditional Cider,e
 2057,2016,🥈 SILVER,,3,675,Westcott Bay Cider,Westcott Bay Cider,Westcott Bay Cider,Westcott Bay Very Dry Cider,English Cider,Traditional Cider,e
@@ -6435,7 +6435,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1826,2016,🥉 BRONZE,,4,447,Noble Cider,Noble Cider,Noble Cider,Golden Arrow,Spiced Cider,Botanical Cider,m
 1851,2016,🥉 BRONZE,,4,823,Red Rover Craft Cider,Red Rover Craft Cider,Red Rover Craft Cider,Fall Cider,Spiced Cider,Botanical Cider,m
 1852,2016,🥉 BRONZE,,4,823,Red Rover Craft Cider,Red Rover Craft Cider,Red Rover Craft Cider,Fire Cider,Spiced Cider,Botanical Cider,m
-1570,2016,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Christmas Cider,Spiced Cider,Botanical Cider,m
+1570,2016,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Christmas Cider,Spiced Cider,Botanical Cider,m
 1872,2016,🥉 BRONZE,,4,550,Schilling Cider,Schilling Cider,Schilling Cider,Chaider,Spiced Cider,Botanical Cider,m
 1880,2016,🥉 BRONZE,,4,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Wassail ,Spiced Cider,Botanical Cider,m
 1613,2016,🥉 BRONZE,,4,181,Carlton Cyderworks,Slake Cider,Slake Cider,Sugar and Spice,Spiced Cider,Botanical Cider,m
@@ -6465,7 +6465,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1735,2016,🥈 SILVER,,3,322,Hawk Knob,Hawk Knob,Hawk Knob,Traditional - Wild Fermented,Wood Aged Cider and Perry,Wood Aged Cider,n
 1751,2016,🥈 SILVER,,3,350,Island Orchard Cider,Island Orchard Cider,Island Orchard Cider,Brut Apple Cider - Oak Aged,Wood Aged Cider and Perry,Wood Aged Cider,n
 1762,2016,🥈 SILVER,,3,372,Kings Highway,Kings Highway Fine Cider,Kings Highway Fine Cider,This Means I Love You,Wood Aged Cider and Perry,Wood Aged Cider,n
-1568,2016,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Buffalo Bluegrass - Kentucky Barrel Aged ,Wood Aged Cider and Perry,Wood Aged Cider,n
+1568,2016,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Buffalo Bluegrass - Kentucky Barrel Aged ,Wood Aged Cider and Perry,Wood Aged Cider,n
 1878,2016,🥈 SILVER,,3,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Rumrunner ,Wood Aged Cider and Perry,Wood Aged Cider,n
 1919,2016,🥈 SILVER,,3,1085,Sonoma Cider,Sonoma Cider,Sonoma Cider,Dry Zider ,Wood Aged Cider and Perry,Wood Aged Cider,n
 1942,2016,🥈 SILVER,,3,587,St. Vrain Cidery,St. Vrain Cidery,St. Vrain Cidery,Barrel-Aged Dry Cider,Wood Aged Cider and Perry,Wood Aged Cider,n
@@ -6486,7 +6486,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1747,2016,🥉 BRONZE,,4,342,Humboldt Cider Company,Humboldt Cider Company,Humboldt Cider Company,"Empty Barrels, Broken Hearts",Wood Aged Cider and Perry,Wood Aged Cider,n
 1832,2016,🥉 BRONZE,,4,38,Northville Winery and Brewing Company,Northville Winery and Brewing Company,Northville Winery and Brewing Company,BBC,Wood Aged Cider and Perry,Wood Aged Cider,n
 1835,2016,🥉 BRONZE,,4,38,Northville Winery and Brewing Company,Northville Winery and Brewing Company,Northville Winery and Brewing Company,Loomer Eclipse,Wood Aged Cider and Perry,Wood Aged Cider,n
-1572,2016,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Organic Oak Aged Dry Cider,Wood Aged Cider and Perry,Wood Aged Cider,n
+1572,2016,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Organic Oak Aged Dry Cider,Wood Aged Cider and Perry,Wood Aged Cider,n
 1612,2016,🥉 BRONZE,,4,181,Carlton Cyderworks,Slake Cider,Slake Cider,Slake,Wood Aged Cider and Perry,Wood Aged Cider,n
 1953,2016,🥉 BRONZE,,4,52,Starcut Ciders,Starcut Ciders,Starcut Ciders,Erraticus 1,Wood Aged Cider and Perry,Wood Aged Cider,n
 1960,2016,🥉 BRONZE,,4,592,Stem Ciders,Stem Ciders,Stem Ciders,Banjo,Wood Aged Cider and Perry,Wood Aged Cider,n
@@ -6634,7 +6634,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1230,2015,🥈 SILVER,,3,38,Northville Winery and Brewing Company,Northville Winery and Brewing Company,Northville Winery and Brewing Company,Rockin Cock,Modern Cider,Modern Cider,a
 1313,2015,🥈 SILVER,,3,819,Pommies Cider Co.,Pommies Cider Co.,Pommies Cider Co.,Pommies Dry Cider,Modern Cider,Modern Cider,a
 1314,2015,🥈 SILVER,,3,819,Pommies Cider Co.,Pommies Cider Co.,Pommies Cider Co.,Pommies Farmhouse Cider,Modern Cider,Modern Cider,a
-1098,2015,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Red Barn Farm Style ,Modern Cider,Modern Cider,a
+1098,2015,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Red Barn Farm Style ,Modern Cider,Modern Cider,a
 1312,2015,🥈 SILVER,,3,2025,Santa Sidra Hard Cider,Santa Sidra Hard Cider,Santa Sidra Hard Cider,"Santa Sidra ""Dry/Seca""",Modern Cider,Modern Cider,a
 1402,2015,🥈 SILVER,,3,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Flagship,Modern Cider,Modern Cider,a
 1409,2015,🥈 SILVER,,3,553,Seattle Cider Company,Seattle Cider Company,Seattle Cider Company,Dry,Modern Cider,Modern Cider,a
@@ -6733,7 +6733,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1139,2015,🥉 BRONZE,,4,18,Forgotten Ciders,Forgotten Ciders,Forgotten Ciders,Windmill Watcher,Heritage Cider,Heritage Cider,c
 1376,2015,🥉 BRONZE,,4,289,Frecon's Cidery,Frecon Farms,Frecon's Cidery,Early Man,Heritage Cider,Heritage Cider,c
 1127,2015,🥉 BRONZE,,4,30,Left Foot Charley,Left Foot Charley,Left Foot Charley,Classic,Heritage Cider,Heritage Cider,c
-1095,2015,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Semi Sweet Organic Cider,Heritage Cider,Heritage Cider,c
+1095,2015,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Semi Sweet Organic Cider,Heritage Cider,Heritage Cider,c
 1135,2015,🥉 BRONZE,,4,619,Texas Keeper Cider,Texas Keeper Cider,Texas Keeper Cider,Texas Keeper No. 1 - 2013,Heritage Cider,Heritage Cider,c
 1258,2015,🥉 BRONZE,,4,635,Tieton Cider Works,Tieton Cider Works,Tieton Cider Works,Blossom Nectar,Heritage Cider,Heritage Cider,c
 1068,2015,🥉 BRONZE,,4,61,Uncle John's,Uncle John's,Uncle John's,American 150,Heritage Cider,Heritage Cider,c
@@ -6749,7 +6749,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1372,2015,🥈 SILVER,,3,1150,Hogan's Cider,Hogan's Cider,Hogan's Cider,Hogan's Dry Cider,English Cider,Traditional Cider,e
 1435,2015,🥈 SILVER,,3,387,Liberty Ciderworks,Liberty Ciderworks,Liberty Ciderworks,Kingston Black SV,English Cider,Traditional Cider,e
 1334,2015,🥈 SILVER,,3,1130,Oliver's Cider & Perry,Oliver's Cider and Perry,Oliver's Cider and Perry,Bittersweet Funk,English Cider,Traditional Cider,e
-1097,2015,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett English Style Cider,English Cider,Traditional Cider,e
+1097,2015,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett English Style Cider,English Cider,Traditional Cider,e
 1362,2015,🥈 SILVER,,3,514,Reverend Nat's Hard Cider,Reverend Nat's Hard Cider,Reverend Nat's Hard Cider,Lorrie's Gold,English Cider,Traditional Cider,e
 1403,2015,🥈 SILVER,,3,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Wild English ,English Cider,Traditional Cider,e
 1206,2015,🥈 SILVER,,3,1673,Sidra Riestra,Sidra Riestra,Sidra Riestra,Guzman Riestra Sidra Brut Nature,English Cider,Traditional Cider,e
@@ -6905,7 +6905,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1069,2015,🥉 BRONZE,,4,25,Crows Hard Cider,Green Bird Cellars,Green Bird Cellars,Crows hard cider chai,Spiced Cider,Botanical Cider,m
 1374,2015,🥉 BRONZE,,4,1150,Hogan's Cider,Hogan's Cider,Hogan's Cider,Hogan's Mulled Cider,Spiced Cider,Botanical Cider,m
 1125,2015,🥉 BRONZE,,4,30,Left Foot Charley,Left Foot Charley,Left Foot Charley,Cinnamon Girl,Spiced Cider,Botanical Cider,m
-1094,2015,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,BlackBird Christmas Cider,Spiced Cider,Botanical Cider,m
+1094,2015,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,BlackBird Christmas Cider,Spiced Cider,Botanical Cider,m
 1414,2015,🥉 BRONZE,,4,553,Seattle Cider Company,Seattle Cider Company,Seattle Cider Company,Pumpkin Spice,Spiced Cider,Botanical Cider,m
 1294,2015,🥉 BRONZE,,4,49,Spicer's Winery,Spicer's Winery,Spicer's Winery,Cider House Reserve,Spiced Cider,Botanical Cider,m
 1047,2015,🥉 BRONZE,,4,51,Forbidden Fruit Cider,St. Julian Winery,St. Julian Winery,Gunga Din Cinnamon Hard Cider,Spiced Cider,Botanical Cider,m
@@ -6960,7 +6960,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1354,2015,🥉 BRONZE,,4,67,2 Towns Ciderhouse,2 Towns Ciderhouse,2 Towns Ciderhouse,The Bad Apple,New England Cider,Specialty Cider and Perry,p
 1176,2015,🥉 BRONZE,,4,750,Cidrerie Milton,Cidrerie Milton,Cidrerie Milton,Les Russet,New England Cider,Specialty Cider and Perry,p
 1377,2015,🥉 BRONZE,,4,289,Frecon's Cidery,Frecon Farms,Frecon's Cidery,Hogshead,New England Cider,Specialty Cider and Perry,p
-1096,2015,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,New England Style ,New England Cider,Specialty Cider and Perry,p
+1096,2015,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,New England Style ,New England Cider,Specialty Cider and Perry,p
 1365,2015,🥉 BRONZE,,4,514,Reverend Nat's Hard Cider,Reverend Nat's Hard Cider,Reverend Nat's Hard Cider,Providence Traditional New England,New England Cider,Specialty Cider and Perry,p
 1054,2015,🥇 GOLD,,2,10,Blake's Hard Cider Co.,Blake's Hard Cider Co.,Blake's Hard Cider Co.,Cyser,Specialty Cider and Perry,Specialty Cider and Perry,P
 1175,2015,🥈 SILVER,,3,750,Cidrerie Milton,Cidrerie Milton,Cidrerie Milton,CID Rosé,Specialty Cider and Perry,Specialty Cider and Perry,P
@@ -7059,7 +7059,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 834,2014,🥈 SILVER,,3,91,Apple Knocker Hard Cider,Owl Creek Vineyard,Apple Knocker Hard Cider,Sweet Knockers,New World Cider,Modern Cider,a
 812,2014,🥈 SILVER,,3,819,Pommies Cider Co.,Pommies Cider Co.,Pommies Cider Co.,Pommies Dry Cider,New World Cider,Modern Cider,a
 836,2014,🥈 SILVER,,3,490,Portland Cider Company,Portland Cider Company,Portland Cider Company,Sorta Sweet,New World Cider,Modern Cider,a
-831,2014,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Red Barn Farm Style Cider,New World Cider,Modern Cider,a
+831,2014,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Red Barn Farm Style Cider,New World Cider,Modern Cider,a
 772,2014,🥈 SILVER,,3,46,Robinette Cellars,Robinette Cellars,Robinette Cellars,Barzilla's Brew,New World Cider,Modern Cider,a
 827,2014,🥈 SILVER,,3,1844,Sietsema Orchards,Sietsema Orchards,Sietsema Orchards,Sietsema's Red Label,New World Cider,Modern Cider,a
 802,2014,🥈 SILVER,,3,570,Snowdrift Cider Co.,Snowdrift Cider Co.,Snowdrift Cider Co.,Cliffbreaks,New World Cider,Modern Cider,a
@@ -7128,7 +7128,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 857,2014,🥈 SILVER,,3,84,Alpenfire Cider,Alpenfire Cider,Alpenfire Cider,Dungeness Semisweet,English Cider,Traditional Cider,e
 838,2014,🥈 SILVER,,3,1150,Hogan's Cider,Hogan's Cider,Hogan's Cider,Hogan's Dry Cider,English Cider,Traditional Cider,e
 848,2014,🥈 SILVER,,3,507,Redbyrd Orchard Cider,Redbyrd Orchard Cider,Redbyrd Orchard Cider,Redbyrd Kingston Black,English Cider,Traditional Cider,e
-845,2014,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett English Style Cider,English Cider,Traditional Cider,e
+845,2014,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett English Style Cider,English Cider,Traditional Cider,e
 854,2014,🥈 SILVER,,3,1118,Sheppy's Cider,Sheppy's Cider,Sheppy's Cider,Sheppy's Kingston Black,English Cider,Traditional Cider,e
 844,2014,🥈 SILVER,,3,570,Snowdrift Cider Co.,Snowdrift Cider Co.,Snowdrift Cider Co.,Dry,English Cider,Traditional Cider,e
 850,2014,🥈 SILVER,,3,61,Uncle John's,Uncle John's,Uncle John's,Melded,English Cider,Traditional Cider,e
@@ -7216,7 +7216,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 1041,2014,🥉 BRONZE,,4,62,Vander Mill,Vander Mill,Vander Mill,Puff The Magic Cyser,Cyser,Specialty Cider and Perry,p
 882,2014,🥇 GOLD,,2,570,Snowdrift Cider Co.,Snowdrift Cider Co.,Snowdrift Cider Co.,Semi Dry,New England Cider,Specialty Cider and Perry,p
 883,2014,🥈 SILVER,,3,157,Boyden Valley Winery & Spirits,Boyden Valley Winery & Spirits,Boyden Valley Winery & Spirits,Vermont Ice Hard Cider,New England Cider,Specialty Cider and Perry,p
-879,2014,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,New England Style Cider,New England Cider,Specialty Cider and Perry,p
+879,2014,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,New England Style Cider,New England Cider,Specialty Cider and Perry,p
 880,2014,🥈 SILVER,,3,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Kings & Spies,New England Cider,Specialty Cider and Perry,p
 885,2014,🥈 SILVER,,3,830,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Sea Cider Farm & Ciderhouse,Pippins,New England Cider,Specialty Cider and Perry,p
 884,2014,🥉 BRONZE,,4,750,Cidrerie Milton,Cidrerie Milton,Cidrerie Milton,Les Russet,New England Cider,Specialty Cider and Perry,p
@@ -7360,8 +7360,8 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 526,2013,🥈 SILVER,,3,490,Portland Cider Company,Portland Cider Company,Portland Cider Company,Sorta Sweet,New World Cider,Modern Cider,a
 528,2013,🥈 SILVER,,3,507,Redbyrd Orchard Cider,Redbyrd Orchard Cider,Redbyrd Orchard Cider,Workman Dry Cider,New World Cider,Modern Cider,a
 529,2013,🥈 SILVER,,3,507,Redbyrd Orchard Cider,Redbyrd Orchard Cider,Redbyrd Orchard Cider,Workman Semi-Dry,New World Cider,Modern Cider,a
-514,2013,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Organic Dry Cider,New World Cider,Modern Cider,a
-515,2013,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Organic Sweet Cider,New World Cider,Modern Cider,a
+514,2013,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Organic Dry Cider,New World Cider,Modern Cider,a
+515,2013,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Organic Sweet Cider,New World Cider,Modern Cider,a
 530,2013,🥈 SILVER,,3,1844,Sietsema Orchards,Sietsema Orchards,Sietsema Orchards,Sietsema's Yellow Label,New World Cider,Modern Cider,a
 531,2013,🥈 SILVER,,3,49,Spicer's Winery,Spicer's Winery,Spicer's Winery,Sweet Williams Original Hard Cider,New World Cider,Modern Cider,a
 532,2013,🥈 SILVER,,3,835,Spirit Tree Estate Cidery,Spirit Tree Estate Cidery,Spirit Tree Estate Cidery,Traditional Pub Cider,New World Cider,Modern Cider,a
@@ -7397,7 +7397,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 563,2013,🥉 BRONZE,,4,38,Northville Winery and Brewing Company,Northville Winery and Brewing Company,Northville Winery and Brewing Company,Loomer Eclipse,New World Cider,Modern Cider,a
 564,2013,🥉 BRONZE,,4,467,Original Sin,Original Sin Cider,Original Sin Cider,Original Sin Newtown Pippin Cider,New World Cider,Modern Cider,a
 565,2013,🥉 BRONZE,,4,490,Portland Cider Company,Portland Cider Company,Portland Cider Company,Kinda Dry,New World Cider,Modern Cider,a
-550,2013,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Organic Semi Sweet ,New World Cider,Modern Cider,a
+550,2013,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Organic Semi Sweet ,New World Cider,Modern Cider,a
 566,2013,🥉 BRONZE,,4,514,Reverend Nat's Hard Cider,Reverend Nat's Hard Cider,Reverend Nat's Hard Cider,Reverend Nat's Revelation Newtown Pippin,New World Cider,Modern Cider,a
 567,2013,🥉 BRONZE,,4,46,Robinette Cellars,Robinette Cellars,Robinette Cellars,Barzillas Brew,New World Cider,Modern Cider,a
 552,2013,🥉 BRONZE,,4,181,Carlton Cyderworks,Slake Cider,Slake Cider,Carry Nation,New World Cider,Modern Cider,a
@@ -7430,7 +7430,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 596,2013,🥉 BRONZE,,4,34,Meckley's Cidery,Meckley's Cidery,Meckley's Cidery,American Revolution ,English Cider,Traditional Cider,e
 597,2013,🥉 BRONZE,,4,418,Methow Valley Ciderhouse,Methow Valley Ciderhouse,Methow Valley Ciderhouse,Pinnacle Goat,English Cider,Traditional Cider,e
 598,2013,🥉 BRONZE,,4,1130,Oliver's Cider & Perry,Oliver's Cider and Perry,Oliver's Cider and Perry,Oliver's Traditional Cider,English Cider,Traditional Cider,e
-590,2013,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett English Style Cider,English Cider,Traditional Cider,e
+590,2013,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett English Style Cider,English Cider,Traditional Cider,e
 591,2013,🥉 BRONZE,,4,181,Carlton Cyderworks,Slake Cider,Slake Cider,Citizen,English Cider,Traditional Cider,e
 599,2013,🥉 BRONZE,,4,836,Summerland Heritage Cider Company,Summerland Heritage Cider Company,Summerland Heritage Cider Company,Tuesday's Original,English Cider,Traditional Cider,e
 600,2013,🥉 BRONZE,,4,636,Tilted Shed Ciderworks,Tilted Shed Ciderworks,Tilted Shed Ciderworks,Lost Orchard ,English Cider,Traditional Cider,e
@@ -7475,7 +7475,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 630,2013,🥉 BRONZE,,4,61,Uncle John's,Uncle John's,Uncle John's,Apple Cherry,Fruit Cider,Fruit Cider,K
 631,2013,🥉 BRONZE,,4,61,Uncle John's,Uncle John's,Uncle John's,Apple Cranberry,Fruit Cider,Fruit Cider,K
 632,2013,🥉 BRONZE,,4,669,Warwick Valley Winery & Distillery,Warwick Valley Winery & Distillery,Warwick Valley Winery & Distillery,Doc's Draft Pear Hard Apple Cider,Fruit Cider,Fruit Cider,K
-712,2013,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Classic Wood Aged Cider,Wood Aged Cider and Perry,Wood Aged Cider,n
+712,2013,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Classic Wood Aged Cider,Wood Aged Cider and Perry,Wood Aged Cider,n
 713,2013,🥈 SILVER,,3,635,Tieton Cider Works,Tieton Cider Works,Tieton Cider Works,Cider Maker's Reserve,Wood Aged Cider and Perry,Wood Aged Cider,n
 714,2013,🥉 BRONZE,,4,67,2 Towns Ciderhouse,2 Towns Ciderhouse,2 Towns Ciderhouse,Traditions Ciderworks 2011 Bourbon Barrel Cider,Wood Aged Cider and Perry,Wood Aged Cider,n
 715,2013,🥉 BRONZE,,4,67,2 Towns Ciderhouse,2 Towns Ciderhouse,2 Towns Ciderhouse,Traditions Ciderworks 2012 Amity Rose Willamette Valley Dry Cider,Wood Aged Cider and Perry,Wood Aged Cider,n
@@ -7496,7 +7496,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 499,2013,🥉 BRONZE,,4,61,Uncle John's,Uncle John's,Uncle John's,Cyser,Cyser,Specialty Cider and Perry,p
 500,2013,🥉 BRONZE,,4,62,Vander Mill,Vander Mill,Vander Mill,Sweet 73,Cyser,Specialty Cider and Perry,p
 612,2013,🥇 GOLD,,2,570,Snowdrift Cider Co.,Snowdrift Cider Co.,Snowdrift Cider Co.,Semi-Dry,New England Cider,Specialty Cider and Perry,p
-613,2013,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,BlackBird New England Cider,New England Cider,Specialty Cider and Perry,p
+613,2013,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,BlackBird New England Cider,New England Cider,Specialty Cider and Perry,p
 614,2013,🥈 SILVER,,3,514,Reverend Nat's Hard Cider,Reverend Nat's Hard Cider,Reverend Nat's Hard Cider,Reverend Nat's Providence Traditional New England,New England Cider,Specialty Cider and Perry,p
 615,2013,🥉 BRONZE,,4,67,2 Towns Ciderhouse,2 Towns Ciderhouse,2 Towns Ciderhouse,The Bad Apple,New England Cider,Specialty Cider and Perry,p
 616,2013,🥉 BRONZE,,4,750,Cidrerie Milton,Cidrerie Milton,Cidrerie Milton,Les Russet,New England Cider,Specialty Cider and Perry,p
@@ -7614,7 +7614,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 402,2012,🥈 SILVER,,3,1150,Hogan's Cider,Hogan's Cider,Hogan's Cider,Hogan's Dry Cider,English Cider,Traditional Cider,e
 405,2012,🥈 SILVER,,3,428,Montana CiderWorks,Montana CiderWorks,Montana CiderWorks,North Fork,English Cider,Traditional Cider,e
 400,2012,🥈 SILVER,,3,1130,Oliver's Cider & Perry,Oliver's Cider and Perry,Oliver's Cider and Perry,Oliver's Bottle Conditioned Dry Cider,English Cider,Traditional Cider,e
-399,2012,🥈 SILVER,,3,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett Cider,English Cider,Traditional Cider,e
+399,2012,🥈 SILVER,,3,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Dabinett Cider,English Cider,Traditional Cider,e
 396,2012,🥈 SILVER,,3,181,Carlton Cyderworks,Slake Cider,Slake Cider,Citizen,English Cider,Traditional Cider,e
 406,2012,🥈 SILVER,,3,675,Westcott Bay Cider,Westcott Bay Cider,Westcott Bay Cider,Westcott Bay Traditional Dry Cider,English Cider,Traditional Cider,e
 403,2012,🥈 SILVER,,3,675,Westcott Bay Cider,Westcott Bay Cider,Westcott Bay Cider,Westcott Bay Traditional Medium Sweet Cider,English Cider,Traditional Cider,e
@@ -7657,7 +7657,7 @@ ID,Year,Medal,Place,Medal_Order,WID,Entrant_Original,Entrant,Entrant_2023,Entry,
 493,2012,🥈 SILVER,,3,61,Uncle John's,Uncle John's,Uncle John's,Barrel Cider,Wood Aged Cider and Perry,Wood Aged Cider,n
 494,2012,🥈 SILVER,,3,668,Wandering Aengus Ciderworks,Wandering Aengus Ciderworks,Wandering Aengus Ciderworks,Oaked Dry,Wood Aged Cider and Perry,Wood Aged Cider,n
 495,2012,🥉 BRONZE,,4,84,Alpenfire Cider,Alpenfire Cider,Alpenfire Cider,Pirate's Plank - Bone Dry,Wood Aged Cider and Perry,Wood Aged Cider,n
-496,2012,🥉 BRONZE,,4,139,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Organic Oak Aged Cider,Wood Aged Cider and Perry,Wood Aged Cider,n
+496,2012,🥉 BRONZE,,4,2325,BlackBird Cider Works,Donovan Orchards Estate Ciders,BlackBird Cider Works,Organic Oak Aged Cider,Wood Aged Cider and Perry,Wood Aged Cider,n
 442,2012,🥈 SILVER,,3,67,2 Towns Ciderhouse,2 Towns Ciderhouse,2 Towns Ciderhouse,Serious Scrump,Applewine,Specialty Cider and Perry,p
 445,2012,🥉 BRONZE,,4,1227,Aspall,Aspall,Aspall,Aspall Cuvee Chevallier Cider,Applewine,Specialty Cider and Perry,p
 444,2012,🥉 BRONZE,,4,407,McClure's Orchard & Winery,McClure's Orchard & Winery,McClure's Orchard & Winery,Dessert Apple Wine,Applewine,Specialty Cider and Perry,p

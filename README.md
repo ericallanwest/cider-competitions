@@ -49,7 +49,10 @@ A producer is one row and one page however many names it was entered under.
 then the row's `WID`, then an exact name match, never a guess. A name carrying
 another producer's `WID` is listed in `reports/producer_id_conflicts.csv`.
 
-To pick up changes from the map:
+The **Update from World Cider Map** workflow picks up the map's newest release
+every Monday, with a second try on Tuesday, and commits and deploys only if everything passes. GitHub
+pauses scheduled workflows after 60 days without repository activity. To do it
+by hand:
 
 ```bash
 python pipeline/update_map.py   # latest release

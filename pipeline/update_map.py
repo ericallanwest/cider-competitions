@@ -16,6 +16,7 @@ import argparse
 import csv
 import io
 import json
+import os
 import sys
 import urllib.request
 from pathlib import Path
@@ -32,7 +33,11 @@ COLUMNS = ["ID", "Name", "Alternate_Name", "Status", "Town_City", "Region", "Cou
 
 
 def get(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "cider-competitions"})
+    headers = {"User-Agent": "cider-competitions"}
+    # GitHub's shared runners often use up the anonymous limit.
+    if os.environ.get("GITHUB_TOKEN") and url.startswith("https://api.github.com/"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=60) as resp:
         return resp.read()
 
