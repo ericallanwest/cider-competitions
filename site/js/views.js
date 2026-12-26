@@ -1,5 +1,6 @@
 import {D, TIER_ORDER, TIER_COLOR, tierOf, tierLabel, awardGlyph, awardValue,
-        awardName, awardOptions, producerLinks, LINK_NAME, esc} from './data.js';
+        awardName, awardOptions, producerLinks, LINK_NAME, PAGE_ID, producerHref,
+        producerNamed, nameKey, nameHas, esc} from './data.js';
 import {readState, writeState, apply, matchesAward} from './filters.js';
 
 const el = id => document.getElementById(id);
@@ -225,7 +226,7 @@ function wireResultsTable(rows, showComp) {
       const name = (r.producer && r.producer.n) || '';
       return `<tr><td>${r.year || ''}</td>
       ${showComp ? `<td>${esc(r.comp.name)}</td>` : ''}
-      <td><a href="#/producer?q=${encodeURIComponent(name)}">${esc(name)}</a></td>
+      <td><a href="${esc(producerHref(r.producer))}">${esc(name)}</a></td>
       <td>${esc(r.entry)}</td><td>${awardLabel(r)}</td><td>${esc(r.style)}</td></tr>`;
     }).join('');
   };
@@ -260,7 +261,7 @@ function leagueRows(rows) {
     if (tier === 'top' || tier === 'gold') t.top++;
     if (r.year) t.years.add(r.year);
     const p = r.producer;
-    if (p && p.n) t.producers.add(p.n);
+    if (p && p.n) t.producers.add(p);
     if (p && p.ct) t.countries.add(p.ct);
     if (r.style) t.styles.add(r.style);
   }
@@ -324,9 +325,9 @@ export function home() {
   const rows = apply(D.rows, st);
   const filtered = rows.length !== D.rows.length;
   const years = [...new Set(rows.map(r => r.year))].filter(Boolean).sort((a, b) => a - b);
-  const producers = new Set(rows.map(r => r.producer && r.producer.n).filter(Boolean));
+  const producers = new Set(rows.map(r => r.producer).filter(Boolean));
   const mapped = new Set(rows.filter(r => r.producer && r.producer.lat != null)
-    .map(r => r.producer.n));
+    .map(r => r.producer));
   const share = producers.size ? Math.round(mapped.size / producers.size * 100) : 0;
   return `<h2>Cider competition results, worldwide</h2>
   <p class="sub">Medals and awards from ${D.meta.competitions} major hard cider competitions,
@@ -393,7 +394,7 @@ const LINK_ICON = {
 };
 
 /** A producer's links as a row of small marks. Empty when there are none,
- *  which is true for 274 of 2,166 producers. */
+ *  which is true of most producers the map does not have. */
 function linkRow(p) {
   const links = producerLinks(p);
   if (!links.length) return '';
@@ -470,17 +471,17 @@ function categoriesIn(rows) {
  *  does not - a national competition is better described by its regions. */
 function originsIn(rows) {
   const countries = new Map(), regions = new Map();
-  const add = (map, key, name) => {
+  const add = (map, key, producer) => {
     if (!key) return;
     const set = map.get(key) || new Set();
-    set.add(name);
+    set.add(producer);
     map.set(key, set);
   };
   for (const r of rows) {
     const p = r.producer;
     if (!p || !p.n) continue;
-    add(countries, p.ct, p.n);
-    add(regions, p.r, p.n);
+    add(countries, p.ct, p);
+    add(regions, p.r, p);
   }
   const wide = countries.size > 1;
   const use = wide ? countries : regions;
@@ -519,7 +520,7 @@ export function competition() {
   const {c, all, rows} = compScope(st);
   const years = [...new Set(rows.map(r => r.year))].filter(Boolean).sort((a, b) => b - a);
   const tiers = tiersIn(rows);
-  const producers = new Set(rows.map(r => r.producer && r.producer.n).filter(Boolean)).size;
+  const producers = new Set(rows.map(r => r.producer).filter(Boolean)).size;
   const filtered = rows.length !== all.length;
   const span = years.length ? `${years[years.length - 1]}&ndash;${years[0]}` : 'no years';
   const nComps = c ? 0 : compsIn(rows).length;
@@ -552,7 +553,7 @@ export function competition() {
   <div class="wrap"><table><thead><tr><th>Award</th><th>Producer</th><th>Cider</th><th>Class</th>
   </tr></thead><tbody>${honours.items.map(r => `<tr>
     <td>${awardLabel(r)}</td>
-    <td><a href="#/producer?q=${encodeURIComponent((r.producer && r.producer.n) || '')}">${
+    <td><a href="${esc(producerHref(r.producer))}">${
       esc((r.producer && r.producer.n) || '')}</a></td>
     <td>${esc(r.entry)}</td><td>${esc(r.category)}</td>
   </tr>`).join('')}</tbody></table></div>
@@ -578,13 +579,14 @@ competition.after = () => {
   wireResultsTable(rows, !c);
 };
 
-/** One producer's rows before and after filtering. `q` names the producer
- *  here, so it is dropped before filtering rather than used as a search term;
+/** One producer's rows before and after filtering. The page's own ID says which
+ *  producer, or `q` names one that has no page; either way `q` is dropped
+ *  before filtering rather than used as a search term;
  *  `comp` is kept, because the dropdown narrows to one of their competitions. */
 function prodScope(st) {
-  const name = st.q.toLowerCase();
-  const all = D.rows.filter(r => ((r.producer && r.producer.n) || '').toLowerCase() === name);
-  return {p: all.length ? all[0].producer : null, all, rows: apply(all, {...st, q: ''})};
+  const p = PAGE_ID ? D.producers.find(x => x.id === PAGE_ID) || null : producerNamed(st.q);
+  const all = p ? D.rows.filter(r => r.producer === p) : [];
+  return {p, all, rows: apply(all, {...st, q: ''})};
 }
 
 const PRODUCER_CAP = 250;
@@ -595,12 +597,12 @@ const PRODUCER_CAP = 250;
 function producerRows(rows) {
   const m = new Map();
   for (const r of rows) {
-    const name = r.producer && r.producer.n;
-    if (!name) continue;
-    let t = m.get(name);
+    const p = r.producer;
+    if (!p || !p.n) continue;
+    let t = m.get(p);
     if (!t) {
-      t = {name, p: r.producer, awards: 0, comps: new Set(), years: new Set()};
-      m.set(name, t);
+      t = {name: p.n, p, awards: 0, comps: new Set(), years: new Set()};
+      m.set(p, t);
     }
     t.awards++;
     t[tierOf(r)] = (t[tierOf(r)] || 0) + 1;
@@ -617,7 +619,7 @@ function producerRows(rows) {
 
 export function producer() {
   const st = readState();
-  if (!st.q) {
+  if (!PAGE_ID && !st.q) {
     const rows = apply(D.rows, {...st, q: ''});
     const tiers = tiersIn(rows);
     const filtered = rows.length !== D.rows.length;
@@ -657,6 +659,7 @@ export function producer() {
   const sorted = [...rows].sort((a, b) => b.year - a.year);
   return `<h2>${esc(p.n)}</h2>
   <p class="sub">${esc(place) || 'Location not recorded'}</p>
+  ${p.aka ? `<p class="note">Also entered as ${p.aka.map(esc).join(', ')}.</p>` : ''}
   ${linkRow(p)}
   <div class="stats">
     <div class="stat"><b>${num(rows.length)}</b><span>awards</span></div>
@@ -668,7 +671,7 @@ export function producer() {
   <p>${comps.map(c => `<a class="pill" href="#/competition?comp=${c.id}">${esc(c.name)}</a>`).join('')}</p>
   ${filterBar(st, {scope, comps, search: false})}
   ${filtered ? `<p class="note" style="margin-top:-.4rem">Filtered from ${num(all.length)} awards.
-     <a href="#/producer?q=${encodeURIComponent(p.n)}">Clear</a>.</p>` : ''}
+     <a href="${esc(producerHref(p))}">Clear</a>.</p>` : ''}
   ${rows.length ? `<div class="chart" id="ch-prod"></div>
   <div class="wrap"><table><thead><tr><th>Year</th><th>Competition</th><th>Cider</th>
     <th>Award</th><th>Category</th></tr></thead><tbody>
@@ -678,7 +681,7 @@ export function producer() {
 }
 producer.after = () => {
   const st = readState();
-  if (!st.q) { wireFilters(); wireProducerTable(); return; }
+  if (!PAGE_ID && !st.q) { wireFilters(); wireProducerTable(); return; }
   const {all, rows} = prodScope(st);
   wireFilters(all);
   medalsByYear(rows, el('ch-prod'), all);
@@ -700,7 +703,7 @@ function wireProducerTable() {
   const render = list => {
     shown = list;
     body.innerHTML = list.slice(0, PRODUCER_CAP).map(t => `<tr>
-      <td><a href="#/producer?q=${encodeURIComponent(t.name)}">${esc(t.name)}</a></td>
+      <td><a href="${esc(producerHref(t.p))}">${esc(t.name)}</a></td>
       <td class="n">${num(t.awards)}</td>
       ${tiers.map(x => `<td class="n">${t[x.id] ? num(t[x.id]) : ''}</td>`).join('')}
       <td class="n">${t.competitions}</td>
@@ -723,9 +726,9 @@ function wireProducerTable() {
   let timer;
   if (find) find.addEventListener('input', e => {
     clearTimeout(timer);
-    const v = e.target.value.trim().toLowerCase();
+    const v = nameKey(e.target.value);
     timer = setTimeout(() => render(
-      v ? all.filter(t => t.name.toLowerCase().includes(v)) : all), 150);
+      v ? all.filter(t => nameHas(t.p, v)) : all), 150);
   });
 }
 
@@ -756,24 +759,24 @@ function drawMap(slotId = 'map') {
   for (const r of rows) {
     const p = r.producer;
     if (!p || p.lat == null || p.lon == null) continue;
-    const t = agg.get(p.n) || {p, n: 0, best: 99};
+    const t = agg.get(p) || {p, n: 0, best: 99};
     t.n++;
     const rank = TIER_ORDER.indexOf(tierOf(r));
     if (rank >= 0 && rank < t.best) t.best = rank;
-    agg.set(p.n, t);
+    agg.set(p, t);
   }
   const feats = [...agg.values()].map(t => ({
     type: 'Feature',
     geometry: {type: 'Point', coordinates: [t.p.lon, t.p.lat]},
     properties: {
-      name: t.p.n, n: t.n,
+      name: t.p.n, href: producerHref(t.p), n: t.n,
       tier: TIER_ORDER[t.best] || 'other',
       place: [t.p.t, t.p.r, t.p.ct].filter(Boolean).join(', '),
     },
   }));
 
   const missing = new Set(rows.filter(r => r.producer && r.producer.lat == null)
-    .map(r => r.producer.n)).size;
+    .map(r => r.producer)).size;
   const note = el('map-note');
   if (note) {
     note.textContent = `${feats.length.toLocaleString()} producers shown. `
@@ -819,7 +822,7 @@ function drawMap(slotId = 'map') {
     mapObj.on('click', 'pts', e => {
       const f = e.features[0].properties;
       new maplibregl.Popup({offset: 10}).setLngLat(e.lngLat).setHTML(
-        `<b><a href="#/producer?q=${encodeURIComponent(f.name)}">${esc(f.name)}</a></b>
+        `<b><a href="${esc(f.href)}">${esc(f.name)}</a></b>
          ${esc(f.place)}<br>${f.n} award${f.n > 1 ? 's' : ''}`).addTo(mapObj);
     });
     mapObj.on('mouseenter', 'pts', () => { mapObj.getCanvas().style.cursor = 'pointer'; });

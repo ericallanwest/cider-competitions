@@ -1,6 +1,7 @@
 producer_name,wid,wcm_name,notes
 1818 farm & cidery,3645,1818 Farm & Cidery,confirmed from parsed_producer_review 2026-09-19
 2 Towns Ciderhous,67,2 Towns Ciderhouse,confirmed from parsed_producer_review 2026-09-19
+Ace Cider,179,ACE Cider,2026-12-26: Eric confirmed 179 and 3129 are different companies. The GLINTCAP 2025 sheet gives these ACE Cider products 3129 (A1A Cidery)
 "ACE Cider I, LLC",179,ACE Cider,confirmed from parsed_producer_review 2026-09-19
 ATHENS WEST END CIDERHOUSE,674,West End Cider House,confirmed from parsed_producer_review 2026-09-19
 Azienda Agricola Ca’ du Ratto,3153,Agriturismo Ca’ Du Ratto,confirmed from parsed_producer_review 2026-09-19
@@ -33,6 +34,7 @@ Clarksburg Cider Co.,1813,Clarksburg Cider,confirmed from parsed_producer_review
 Cydr Ignacow,1665,Cydr Ignaców,confirmed from parsed_producer_review 2026-09-19
 Des Bouteilles à l’Amère,2541,Des Bouteilles à l'Amère,confirmed from parsed_producer_review 2026-09-19
 Distillerie Paul Coïc,1588,Cidrerie Paul Coïc,confirmed from parsed_producer_review 2026-09-19
+Donovan Orchards Estate Ciders,2325,Donovan Orchards Estate Ciders,2026-12-26: provisional. The GLINTCAP sheet gives this name 139 (Resurgence Brewing Co.); both have made BlackBird. Awaiting review
 Door Peninsula Winery & Ciders,240,Door Peninsula Winery,confirmed from parsed_producer_review 2026-09-19
 Empyrical Orchards & Cider,2037,Empyrical Orchard & Cidery,singular/plural differs in both words
 Endless Orchard,2547,Endless Orchard Cider,confirmed from parsed_producer_review 2026-09-19

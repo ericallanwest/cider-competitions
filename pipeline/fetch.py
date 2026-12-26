@@ -20,9 +20,10 @@ Auth, in the order tried:
 
 This never runs in CI - CI rebuilds from the committed snapshot instead.
 
-    python pipeline/fetch.py                 # all active sources + lookups
+    python pipeline/fetch.py                 # all active sources
     python pipeline/fetch.py --only glintcap
-    python pipeline/fetch.py --lookups-only  # just the World Cider Map
+
+Producers come from the World Cider Map release instead: see update_map.py.
 """
 import argparse
 import json
@@ -203,15 +204,12 @@ def main() -> None:
                     default=os.environ.get("CIDER_IMPERSONATE"),
                     help="service account to impersonate (no key file needed)")
     ap.add_argument("--only", help="fetch a single competition_id")
-    ap.add_argument("--lookups-only", action="store_true",
-                    help="fetch only the lookup sheets (World Cider Map)")
     ap.add_argument("--all-tabs", action="store_true",
                     help="fetch every tab, not just the grain tab in sheet_tables.csv "
                          "(off by default: other tabs can embed API keys)")
     args = ap.parse_args()
 
     sources = lib.read_csv(lib.CONFIG / "sources.csv")
-    lookups = lib.read_csv(lib.CONFIG / "lookups.csv")
     tables = lib.CONFIG / "sheet_tables.csv"
     wanted: dict[str, set[str]] = {}
     for t in (lib.read_csv(tables) if tables.exists() else []):
@@ -219,13 +217,11 @@ def main() -> None:
             wanted.setdefault(t["source_id"], set()).add(t["tab"].removesuffix(".csv"))
     client = open_client(args.key, args.impersonate)
 
-    targets = []
-    if not args.lookups_only:
-        targets = [s for s in sources if s["status"] == "active"]
-        if args.only:
-            targets = [s for s in sources if s["competition_id"] == args.only]
-            if not targets:
-                sys.exit(f"No source with competition_id={args.only!r}")
+    targets = [s for s in sources if s["status"] == "active"]
+    if args.only:
+        targets = [s for s in sources if s["competition_id"] == args.only]
+        if not targets:
+            sys.exit(f"No source with competition_id={args.only!r}")
 
     failures = []
     for src in targets:
@@ -237,15 +233,6 @@ def main() -> None:
         except Exception as exc:  # noqa: BLE001 - report and keep going
             print(f"  {src['competition_id']}: FAILED - {exc}", file=sys.stderr)
             failures.append(src["competition_id"])
-
-    if not args.only:
-        for lk in lookups:
-            try:
-                tabs = dump_sheet(client, lk["sheet_id"], lib.SNAPSHOT / "_lookups" / lk["lookup"])
-                print(f"  {lk['lookup']}: {len(tabs)} tabs")
-            except Exception as exc:  # noqa: BLE001
-                print(f"  {lk['lookup']}: FAILED - {exc}", file=sys.stderr)
-                failures.append(lk["lookup"])
 
     if failures:
         print(f"\n{len(failures)} source(s) unreadable: {', '.join(failures)}\n"

@@ -21,8 +21,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lib
+from identity import reference as map_names
 
-REFERENCE = lib.ROOT / "data" / "reference" / "producers_geo.csv"
+
 ALIASES = lib.ROOT / "crosswalks" / "producer_aliases.csv"
 OUT = lib.REPORTS / "producer_match_review.csv"
 
@@ -75,7 +76,7 @@ def main() -> None:
                for r in (lib.read_csv(ALIASES) if ALIASES.exists() else [])}
     unmapped = [p for p in unmapped if p["producer_name"].casefold() not in already]
 
-    reference = [r for r in lib.read_csv(REFERENCE) if lib.clean(r["name"])]
+    reference = map_names()
     # Index by token so each producer is only compared against plausible rows,
     # rather than all ~4,200 of them.
     index: dict[str, list[dict]] = {}

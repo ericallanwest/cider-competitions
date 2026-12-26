@@ -35,3 +35,6 @@ data/snapshot/_lookups/
 # committed before this rule and stay tracked, since .gitignore has no say
 # over files already in the index.
 data/source/web/*/*/*
+
+# Producer pages, written by build.py from site/index.html on every deploy.
+site/producer/

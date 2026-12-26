@@ -12,7 +12,7 @@ python -m venv .venv
 ```
 
 To let the pipeline read the sheets, point it at a Google service-account key
-that has **read** access to the competition sheets and the World Cider Map:
+that has **read** access to the competition sheets:
 
 ```bash
 export GOOGLE_APPLICATION_CREDENTIALS=/path/to/key.json   # never commit this
@@ -29,7 +29,8 @@ export GOOGLE_APPLICATION_CREDENTIALS=/path/to/key.json   # never commit this
    Use `X` for entrants who are not in the map — individuals and amateurs. That
    is a real value, not a gap.
 
-3. **Run the pipeline.**
+3. **Run the pipeline.** If you added producers to the World Cider Map, wait for
+   its next release and run `python pipeline/update_map.py` first.
 
    ```bash
    python pipeline/run_all.py

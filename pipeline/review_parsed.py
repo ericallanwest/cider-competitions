@@ -31,9 +31,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lib
+from identity import Resolver, reference as map_names
 from suggest_matches import score, tokens
 
-REFERENCE = lib.ROOT / "data" / "reference" / "producers_geo.csv"
+
 ALIASES = lib.ROOT / "crosswalks" / "producer_aliases.csv"
 OUT = lib.REPORTS / "parsed_producer_review.csv"
 
@@ -66,17 +67,11 @@ def main() -> None:
         print("No live awards came from a parsed source.")
         return
 
-    # Producers the dataset can already identify. Read from producers.csv, not
-    # from the award rows: that is where a confirmed alias has been applied, so
+    # Producers the dataset can already identify. Asked of the resolver, not
+    # read from the award rows: that is where a confirmed alias is applied, so
     # a producer resolved by yesterday's review stops being asked about today.
-    producers = lib.read_csv(lib.OUT / "producers.csv")
-    known = {}
-    for p in producers:
-        wid = lib.clean(p["wid"])
-        if wid and wid.upper() != "X":
-            known[lib.clean(p["producer_name"]).casefold()] = (wid, p["producer_name"])
+    resolve = Resolver(awards)
 
-    mapped = {lib.clean(p["producer_name"]).casefold(): p["latitude"] for p in producers}
     already = {lib.clean(r["producer_name"]).casefold()
                for r in (lib.read_csv(ALIASES) if ALIASES.exists() else [])}
 
@@ -86,12 +81,12 @@ def main() -> None:
         name = lib.clean(a["producer_name"])
         if not name:
             continue
-        e = seen.setdefault(name, {"awards": 0, "where": set()})
+        e = seen.setdefault(name, {"awards": 0, "where": set(), "wid": resolve(a)})
         e["awards"] += 1
         src = sources[origin_of(a)]
         e["where"].add(f'{src["competition_id"]} {src["year"]}')
 
-    reference = [r for r in lib.read_csv(REFERENCE) if lib.clean(r["name"])]
+    reference = map_names()
     index: dict[str, list[dict]] = {}
     for r in reference:
         for t in tokens(r["name"]):
@@ -100,14 +95,14 @@ def main() -> None:
     rows = []
     for name, e in seen.items():
         folded = name.casefold()
-        hit = known.get(folded)
+        hit = e["wid"]
         row = {
             "producer_name": name,
             "status": "matches-known-producer" if hit else "new-or-misspelt",
             "crawled_awards": e["awards"],
             "appears_in": "; ".join(sorted(e["where"])),
-            "current_wid": hit[0] if hit else "",
-            "on_map": "yes" if mapped.get(folded) else "no",
+            "current_wid": hit,
+            "on_map": "yes" if hit and resolve.world[hit]["Latitude"] else "no",
             "in_aliases": "yes" if folded in already else "",
             "confirm_wid": "",
         }

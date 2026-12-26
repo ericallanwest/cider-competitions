@@ -1,12 +1,13 @@
-"""Build data/out/producers.csv - one row per producer, with coordinates where known.
+"""Build data/out/producers.csv - one row per producer.
 
-Coordinates come from data/reference/producers_geo.csv, which is committed and
-therefore identical on every machine. Regenerate it with extract_geo.py when
-the World Cider Map changes; this stage never reads machine-local paths, so CI
-rebuilds byte-identical output.
+A producer in the World Cider Map is one row however many names it was entered
+under, and takes its name, coordinates and links from the map. identity.py
+decides which award belongs to whom. Refresh the map with update_map.py; this
+stage only reads committed files, so CI rebuilds byte-identical output.
 
-Producers with no coordinates are still emitted - they appear in tables and
-counts, they just get no map pin. Nothing is invented.
+Producers the map does not have are still emitted, one row per name - they
+appear in tables and counts, they just get no pin and no permanent page.
+Nothing is invented.
 """
 import collections
 import re
@@ -15,32 +16,18 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lib
+from identity import Resolver, load_countries, match_key
 
-REFERENCE = lib.ROOT / "data" / "reference" / "producers_geo.csv"
-ALIASES = lib.ROOT / "crosswalks" / "producer_aliases.csv"
-COUNTRIES = lib.ROOT / "crosswalks" / "countries.csv"
 # Links the World Cider Map carries for a producer. website and google also
 # arrive on award rows from the competition sheets; the map wins where both
 # have one, being the place producer identity is actually maintained.
-LINKS = ["website", "facebook", "instagram", "google", "untappd", "yelp", "tripadvisor"]
-FIELDS = (["producer_id", "producer_name", "wid", "awards", "medals",
+LINKS = {"website": "Website", "facebook": "Facebook", "instagram": "Instagram",
+         "google": "Google", "untappd": "Untappd", "yelp": "Yelp",
+         "tripadvisor": "TripAdvisor"}
+FIELDS = (["producer_id", "producer_name", "also_entered_as", "wid", "awards", "medals",
            "first_year", "last_year", "competitions",
            "town", "region", "country", "latitude", "longitude", "geo_source"]
-          + LINKS)
-
-
-def match_key(name: str) -> str:
-    """Lookup key that ignores typographic variation only.
-
-    Curly and straight apostrophes are the same character to a reader, and
-    differ constantly between sources ("Oliver's" vs "Oliver’s"). Folding them
-    here fixes the join without touching the authored name, which is still
-    what gets displayed and written to awards.csv.
-    """
-    text = lib.clean(name)
-    for ch in "‘’ʼ´`":
-        text = text.replace(ch, "'")
-    return text.replace("“", '"').replace("”", '"').casefold()
+          + list(LINKS))
 
 
 def slug(name: str) -> str:
@@ -48,106 +35,85 @@ def slug(name: str) -> str:
     return s or "unknown"
 
 
-def load_countries() -> dict:
-    """Spelling variants of one designation only. Never merges designations."""
-    if not COUNTRIES.exists():
-        return {}
-    return {lib.clean(r["raw"]).casefold(): lib.clean(r["canonical"])
-            for r in lib.read_csv(COUNTRIES) if lib.clean(r.get("raw", ""))}
-
-
-def load_geo() -> tuple[dict, dict]:
-    """Returns (by_name, by_wid), each -> a dict of place, coordinates and links."""
-    by_name, by_wid = {}, {}
-    if not REFERENCE.exists():
-        print(f"  note: {REFERENCE.name} missing - no coordinates will be attached")
-        return by_name, by_wid
-    countries = load_countries()
-    for r in lib.read_csv(REFERENCE):
-        country = lib.clean(r["country"])
-        country = countries.get(country.casefold(), country)
-        entry = {"town": lib.clean(r["town"]), "region": lib.clean(r["region"]),
-                 "country": country, "latitude": lib.clean(r["latitude"]),
-                 "longitude": lib.clean(r["longitude"]), "source": lib.clean(r["source"]),
-                 **{k: lib.clean(r.get(k, "")) for k in LINKS}}
-        name, wid = lib.clean(r["name"]), lib.clean(r["wid"])
-        if name:
-            by_name.setdefault(match_key(name), entry)
-        if wid:
-            by_wid.setdefault(wid, entry)
-    return by_name, by_wid
-
-
-def load_aliases() -> dict:
-    """Hand-confirmed producer -> World Cider Map ID. Decided once, kept forever."""
-    if not ALIASES.exists():
-        return {}
-    return {match_key(r["producer_name"]): lib.clean(r["wid"])
-            for r in lib.read_csv(ALIASES) if lib.clean(r.get("wid", ""))}
+def producer_key(award: dict, resolve: Resolver) -> str:
+    """What makes two awards the same producer: the map ID, else the name."""
+    return resolve(award) or "name:" + match_key(award["producer_name"])
 
 
 def main() -> None:
     awards = lib.read_csv(lib.OUT / "awards.csv")
-    geo, geo_by_wid = load_geo()
-    aliases = load_aliases()
+    resolve = Resolver(awards)
+    countries = load_countries()
 
     agg: dict[str, dict] = {}
     for r in awards:
-        key = r["producer_name"].casefold()
+        key = producer_key(r, resolve)
         p = agg.setdefault(key, {
-            "producer_id": slug(r["producer_name"]), "producer_name": r["producer_name"],
-            "wid": r["wid"], "awards": 0, "medals": 0,
-            "years": set(), "comps": set(),
-            "town": "", "region": "", "country": "",
+            "wid": "" if key.startswith("name:") else key, "awards": 0, "medals": 0,
+            "names": collections.Counter(), "years": set(), "comps": set(),
+            "places": {"town": [], "region": [], "country": []},
             "latitude": "", "longitude": "", "geo_source": "none",
             **{k: "" for k in LINKS},
         })
+        p["names"][r["producer_name"]] += 1
         p["awards"] += 1
         if r["award_kind"] in ("medal", "place"):
             p["medals"] += 1
         if r["year"]:
             p["years"].add(int(r["year"]))
         p["comps"].add(r["competition_id"])
-        for field in ("town", "region", "country", "website", "google", "wid"):
-            if not p[field] and r.get(field):
-                p[field] = r[field]
+        for field, seen in p["places"].items():
+            if r.get(field) and r[field] not in seen:
+                seen.append(r[field])
+        for field in ("website", "google"):
+            p[field] = p[field] or r.get(field, "")
 
-    hits = 0
-    for key, p in agg.items():
-        # A confirmed alias wins over the name match it was created to fix.
-        # Prefer the World Cider Map ID the competition sheets carry: it is an
-        # explicit identity decision, where a name match is only an inference.
-        # 'X' is the deliberate sentinel for entrants that are not in the map.
-        mkey = match_key(p["producer_name"])
-        alias_wid = aliases.get(mkey)
-        own_wid = p["wid"] if p["wid"] and p["wid"].upper() != "X" else ""
-        found = None
-        for candidate in (alias_wid, own_wid):
-            if candidate and candidate in geo_by_wid:
-                found = geo_by_wid[candidate]
-                p["wid"] = candidate
-                break
-        found = found or geo.get(mkey)
-        if found:
-            p["town"] = p["town"] or found["town"]
-            p["region"] = p["region"] or found["region"]
-            p["country"] = p["country"] or found["country"]
-            p["latitude"] = found["latitude"]
-            p["longitude"] = found["longitude"]
-            p["geo_source"] = found["source"]
-            for k in LINKS:
-                if found.get(k):
-                    p[k] = found[k]
-            hits += 1
+    for p in agg.values():
+        on_map = {}
+        if p["wid"]:
+            m = resolve.world[p["wid"]]
+            country = lib.clean(m["Country"])
+            p["producer_id"], p["producer_name"] = p["wid"], lib.clean(m["Name"])
+            on_map = {"town": lib.clean(m["Town_City"]), "region": lib.clean(m["Region"]),
+                      "country": countries.get(country.casefold(), country)}
+            if m["Latitude"] and m["Longitude"]:
+                p["latitude"], p["longitude"] = m["Latitude"], m["Longitude"]
+                p["geo_source"] = "world_cider_map"
+            for k, col in LINKS.items():
+                p[k] = lib.clean(m[col]) or p[k]
+        else:
+            p["producer_name"] = p["names"].most_common(1)[0][0]
+            p["producer_id"] = slug(p["producer_name"])
+        # The results' own designation stands, as the README explains. Where they
+        # give several ("Wisconsin", then the judging region "Central"), take
+        # the one the map agrees with, else the first.
+        for field, seen in p["places"].items():
+            mapped = on_map.get(field, "")
+            p[field] = mapped if mapped in seen or not seen else seen[0]
+        # Every other name on the results, so a search for one finds them.
+        shown = {match_key(p["producer_name"])}
+        others = []
+        for name, _ in p["names"].most_common():
+            if match_key(name) not in shown:
+                shown.add(match_key(name))
+                others.append(name)
+        p["also_entered_as"] = "; ".join(others)
         p["first_year"] = min(p["years"]) if p["years"] else ""
         p["last_year"] = max(p["years"]) if p["years"] else ""
         p["competitions"] = len(p["comps"])
 
-    rows = sorted(agg.values(), key=lambda p: (-p["medals"], p["producer_name"]))
+    rows = sorted(agg.values(), key=lambda p: (-p["medals"], p["producer_name"], p["producer_id"]))
     lib.write_csv(lib.OUT / "producers.csv", rows, FIELDS)
-    print(f"producers.csv: {len(rows)} producers, {hits} geocoded ({hits/len(rows):.0%})")
-    by_src = collections.Counter(p["geo_source"] for p in rows)
-    print("  geo sources:", dict(by_src))
+    mapped = sum(1 for p in rows if p["wid"])
+    placed = sum(1 for p in rows if p["latitude"])
+    print(f"producers.csv: {len(rows)} producers, {mapped} in the World Cider Map, {placed} geocoded")
+
+    conflicts = resolve.conflicts(awards)
+    lib.write_csv(lib.REPORTS / "producer_id_conflicts.csv", conflicts,
+                  ["producer_name", "wid", "wid_is", "name_belongs_to", "competition_id", "awards"])
+    if conflicts:
+        print(f"  {len(conflicts)} name(s) carry the WID of a different producer - "
+              f"see reports/producer_id_conflicts.csv")
 
 
 if __name__ == "__main__":
